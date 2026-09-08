@@ -65,7 +65,7 @@ const Nav = () => {
           <li>
             <a
               onClick={() => track("Resume Download")}
-              href="./Sayed Mohamed Sayed.pdf"
+              href="./Sayed Mohamed Sayed - Full Stack Developer.pdf"
               className="btn"
               download
             >

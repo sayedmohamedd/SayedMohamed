@@ -20,8 +20,8 @@ const Project = ({ project, featured = false }) => {
     >
       {/* Image */}
       <img
-        src={project.image}
-        alt={project.name}
+        src={project?.image}
+        alt={project?.name}
         loading="lazy"
         className="
           absolute
@@ -87,7 +87,7 @@ const Project = ({ project, featured = false }) => {
           duration-300
         "
       >
-        <h3 className="text-2xl font-bold mb-2">{project.name}</h3>
+        <h3 className="text-2xl font-bold mb-2 text-gray-300">{project.name}</h3>
 
         <p className="text-gray-300 text-sm mb-4">
           {project?.description?.slice(0, 80)}...

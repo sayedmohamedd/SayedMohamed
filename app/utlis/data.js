@@ -2,67 +2,37 @@ export const services = [
   {
     title: "Frontend Development",
     description:
-      "HTML5, CSS3, JavaScript, ReactJS, NextJS, Redux Toolkit, TailwindCSS, Framer Motion and Front-End Concepts ( Responsive Design, Cross-Browser Compatibility, ... )",
+      "Modern, responsive, and interactive web applications using React.js, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, Zustand, and Framer Motion, with a strong focus on performance, responsive design, accessibility, and clean UI.",
   },
   {
     title: "Backend Development",
     description:
-      "NodeJS ,ExpressJS, MongoDB , MySQL, REST API and backend Concepts ( Authentication, Authorization, ... )",
+      "Scalable backend applications and RESTful APIs using Node.js, Express.js, NestJS, Prisma, PostgreSQL, MongoDB, and MySQL, with authentication, authorization, validation, error handling, and database integration.",
   },
   {
-    title: "Full Stack MERN Development",
+    title: "Full Stack Web Development",
     description:
-      "Full Stack MERN Development with ReactJS, NodeJS, ExpressJS and MongoDB",
+      "Complete full-stack web applications using modern frontend and backend technologies, including Next.js, React.js, Node.js, NestJS, PostgreSQL, MongoDB, Prisma, and REST APIs.",
+  },
+  {
+    title: "E-Commerce Development",
+    description:
+      "Custom e-commerce applications with product management, search and filtering, shopping carts, authentication, orders, payments, and responsive user experiences.",
   },
   {
     title: "Shopify Development",
     description:
-      "Shopify E-Commerce Development with Shopify Liquid, HTML, CSS, JavaScript, and Shopify API",
+      "Custom Shopify storefronts and e-commerce experiences using Shopify Liquid, HTML, CSS, JavaScript, and Shopify APIs.",
+  },
+  {
+    title: "API & Third-Party Integration",
+    description:
+      "Integration of REST APIs and third-party services such as payment gateways, Cloudinary, email services, authentication providers, and real-time communication using Socket.io.",
   },
 ];
 
-// export const skills = [
-//   { name: "HTML5", percentage: "w-[90%]" },
-//   { name: "CSS3", percentage: "w-[90%]" },
-//   { name: "JavaScript", percentage: "w-[90%]" },
-//   { name: "React.JS", percentage: "w-[85%]" },
-//   { name: "Next.JS", percentage: "w-[90%]" },
-//   { name: "Redux Toolkit", percentage: "w-[90%]" },
-//   { name: "Tailwind.CSS", percentage: "w-[90%]" },
-//   { name: "Framer Motion", percentage: "w-[80%]" },
-//   { name: "Node.JS", percentage: "w-[80%]" },
-//   { name: "Express.JS", percentage: "w-[80%]" },
-//   { name: "MongoDB", percentage: "w-[80%]" },
-//   { name: "MySQL", percentage: "w-[75%]" },
-//   { name: "Electron.JS", percentage: "w-[75%]" },
-//   { name: "REST API", percentage: "w-[90%]" },
-//   { name: "Git & Github", percentage: "w-[90%]" },
-//   { name: "OOP", percentage: "w-[80%]" },
-//   { name: "Python", percentage: "w-[70%]" },
-//   { name: "Figma", percentage: "w-[70%]" },
-// ];
-// export const skills = [
-//   "HTML5",
-//   "CSS3",
-//   "JavaScript",
-//   "React.JS",
-//   "Next.JS",
-//   "Redux Toolkit",
-//   "Tailwind.CSS",
-//   "Framer Motion",
-//   "Node.JS",
-//   "Express.JS",
-//   "MongoDB",
-//   "MySQL",
-//   "Electron.JS",
-//   "REST API",
-//   "Git & Github",
-//   "OOP",
-//   "Python",
-//   "Figma",
-// ];
-
 export const skills = [
+  // Frontend
   {
     name: "HTML5",
     icon: "🌐",
@@ -79,20 +49,41 @@ export const skills = [
     category: "Frontend",
   },
   {
+    name: "TypeScript",
+    icon: "🔷",
+    category: "Frontend",
+  },
+  {
     name: "React.js",
     icon: "⚛",
     category: "Frontend",
   },
+
+  // Frameworks
   {
     name: "Next.js",
     icon: "▲",
     category: "Framework",
   },
   {
+    name: "NestJS",
+    icon: "🐱",
+    category: "Framework",
+  },
+
+  // State Management
+  {
     name: "Redux Toolkit",
     icon: "🛠",
     category: "State Management",
   },
+  {
+    name: "Zustand",
+    icon: "🐻",
+    category: "State Management",
+  },
+
+  // Styling & UI
   {
     name: "Tailwind CSS",
     icon: "💨",
@@ -103,6 +94,8 @@ export const skills = [
     icon: "🎬",
     category: "Animation",
   },
+
+  // Backend
   {
     name: "Node.js",
     icon: "🟢",
@@ -114,13 +107,37 @@ export const skills = [
     category: "Backend",
   },
   {
-    name: "Nest.js",
-    icon: "🚀",
+    name: "REST API",
+    icon: "🔌",
     category: "Backend",
   },
   {
+    name: "Socket.io",
+    icon: "🔄",
+    category: "Backend",
+  },
+
+  // Authentication
+  {
+    name: "JWT",
+    icon: "🔐",
+    category: "Authentication",
+  },
+  {
+    name: "OAuth",
+    icon: "🔑",
+    category: "Authentication",
+  },
+
+  // Database
+  {
     name: "MongoDB",
     icon: "🍃",
+    category: "Database",
+  },
+  {
+    name: "PostgreSQL",
+    icon: "🐘",
     category: "Database",
   },
   {
@@ -129,15 +146,31 @@ export const skills = [
     category: "Database",
   },
   {
-    name: "PostgreSQL",
-    icon: "🗄",
+    name: "Prisma",
+    icon: "◼",
     category: "Database",
   },
+
+  // API & Data Fetching
   {
-    name: "REST API",
-    icon: "🔌",
-    category: "Backend",
+    name: "Axios",
+    icon: "📡",
+    category: "Tools",
   },
+  {
+    name: "React Query",
+    icon: "🔄",
+    category: "Tools",
+  },
+
+  // Cloud & Services
+  {
+    name: "Cloudinary",
+    icon: "☁️",
+    category: "Tools",
+  },
+
+  // Tools
   {
     name: "Git",
     icon: "📦",
@@ -149,10 +182,17 @@ export const skills = [
     category: "Tools",
   },
   {
+    name: "Vercel",
+    icon: "▲",
+    category: "Tools",
+  },
+  {
     name: "Python",
     icon: "🐍",
     category: "Tools",
   },
+
+  // Design
   {
     name: "Figma",
     icon: "🎯",
@@ -161,6 +201,24 @@ export const skills = [
 ];
 
 export const projects = [
+  {
+    name: "EDUCore",
+    slug: "educore",
+    description:
+      "A full-stack e-learning platform where students can discover and purchase courses, teachers can create and manage educational content, and administrators can manage the platform. Features include role-based authentication, course management, curriculum with sections and lessons, quizzes, assignments, learning progress, reviews, payments, wallets, transactions, refunds, and teacher withdrawals. Built with Next.js, NestJS, PostgreSQL, Prisma, Tailwind CSS, and Zustand.",
+    link: "https://educore-platform-client.vercel.app/",
+    github: "https://github.com/sayedmohamedd/educore-platform",
+    image: "./projects/educore.png",
+    tech: [
+      "Next.js",
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Tailwind CSS",
+      "Zustand",
+    ],
+  },
   {
     name: "Mountain Matrix",
     slug: "mountian-matrix",
@@ -192,6 +250,16 @@ export const projects = [
     tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
   },
   {
+    name: "Angular Dashbaord",
+    slug: "angular-dashboard",
+    description:
+      "A modern Angular dashboard with real-time data visualization and interactive components.",
+    link: "https://angular-task-xi-two.vercel.app",
+    image: "./projects/angular-dashboard.jpg",
+    github: "https://github.com/sayedmohamedd/angular-task",
+    tech: ["Angular", "TypeScript", "Tailwind CSS"],
+  },
+  {
     name: "Social App",
     slug: "social-media",
     description:
@@ -215,7 +283,7 @@ export const projects = [
     name: "TEDx",
     slug: "tedx",
     description:
-      "TEDx Banisuef Event Website 2022 with pure technologies (HTML, CSS, JavaScript) ",
+      "TEDx Banisuef Event Website 2022 with pure technologies (HTML, CSS, JavaScript)",
     image: "./projects/tedx.png",
     tech: ["HTML", "CSS", "JavaScript"],
     link: "https://sayedmohamedd.github.io/TEDx/",
@@ -247,7 +315,7 @@ export const projects = [
       "Shopify E-Commerce Website with Shopify Liquid, HTML, CSS, JavaScript, and Shopify API",
     link: "https://sarabegypt.myshopify.com/",
     github: "https://github.com/sayedmuhammed74/sarab",
-    image: "./projects/sarab.PNG",
+    image: "./projects/sarab.PNG" || "./projects/sarab.png",
     tech: ["Shopify Liquid", "HTML", "CSS", "JavaScript", "Shopify API"],
   },
 ];
