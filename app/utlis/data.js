@@ -202,10 +202,10 @@ export const skills = [
 
 export const projects = [
   {
-    name: "EDUCore",
+    name: "EduCore",
     slug: "educore",
     description:
-      "A full-stack e-learning platform where students can discover and purchase courses, teachers can create and manage educational content, and administrators can manage the platform. Features include role-based authentication, course management, curriculum with sections and lessons, quizzes, assignments, learning progress, reviews, payments, wallets, transactions, refunds, and teacher withdrawals. Built with Next.js, NestJS, PostgreSQL, Prisma, Tailwind CSS, and Zustand.",
+      "A full-stack e-learning marketplace built from scratch where students can discover and enroll in courses, instructors can create and manage complete learning content, and administrators can manage the entire platform. The platform includes JWT authentication with role-based access control, course creation and approval workflows, sections and lessons, video content, quizzes, assignments, learning progress tracking, reviews, payments, enrollments, instructor wallets, transactions, refunds, withdrawals, and administrative dashboards. Built with Next.js 16, NestJS, PostgreSQL, Prisma ORM, Tailwind CSS, and Zustand.",
     link: "https://educore-platform-client.vercel.app/",
     github: "https://github.com/sayedmohamedd/educore-platform",
     image: "./projects/educore.png",
@@ -220,12 +220,30 @@ export const projects = [
     ],
   },
   {
+    name: "Video Editor Portfolio",
+    slug: "video-editor-portfolio",
+    description:
+      "A cinematic portfolio website and custom content management system built for a video editor and creative professional. The public website showcases video projects, services, featured work, and an immersive video-first hero experience, while the private dashboard provides full content management for works, services, and website content. Includes Supabase authentication, PostgreSQL data management, Cloudinary video uploads, signed media uploads, CRUD operations, project statistics, featured works, service management, and a custom HUD-inspired admin interface. Built with Next.js, TypeScript, Supabase, Cloudinary, Tailwind CSS, and Lucide.",
+    link: "https://yasser-alpha.vercel.app/",
+    github: "https://github.com/sayedmohamedd/yasser_portfolio",
+    image: "./projects/video-editor-portfolio.png",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Cloudinary",
+      "Tailwind CSS",
+      "Lucide",
+    ],
+  },
+  {
     name: "Mountain Matrix",
     slug: "mountian-matrix",
     description:
       "Designed and developed a sleek, conversion-focused landing page for Mountain Matrix, a company that provides high-quality leads and appointment setting for roofing, solar, and home improvement businesses. Built with Next.js 15, Tailwind CSS v4, and Framer Motion, delivering excellent performance and a premium user experience.",
     link: "https://mountains-matrix-s.vercel.app/",
-    github: "https://github.com/sayedmuhammed74/mountain-matrix",
+    github: "https://github.com/sayedmohamedd/mountain-matrix",
     image: "./projects/mountain-matrix.png",
     tech: ["Next.js", "Tailwind.css", "Framer Motion"],
   },
@@ -237,7 +255,7 @@ export const projects = [
     tech: ["Next.js", "Tailwind.css", "Framer Motion", "React Query"],
     image: "./projects/int.png",
     link: "https://int-firm.com/",
-    github: "https://github.com/sayedmuhammed74/int",
+    github: "https://github.com/sayedmohamedd/int",
   },
   {
     name: "Mashro3",
@@ -246,7 +264,7 @@ export const projects = [
       "A complete online store built with React.js and Redux. Features include shopping cart management, product filtering & search, product details, offers section, and a responsive UI using Tailwind CSS.",
     link: "https://mashro3.vercel.app/",
     image: "./projects/e-commerce.png",
-    github: "https://github.com/sayedmuhammed74/mashro3",
+    github: "https://github.com/sayedmohamedd/mashro3",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
   },
   {
@@ -266,8 +284,8 @@ export const projects = [
       "Responsive Front End Social with pure technologies (HTML, CSS, JavaScript)",
     tech: ["HTML", "CSS", "JavaScript"],
     image: "./projects/social.png",
-    link: "https://sayedmuhammed74.github.io/social",
-    github: "https://github.com/sayedmuhammed74/social",
+    link: "https://sayedmohamedd.github.io/social",
+    github: "https://github.com/sayedmuhammedd/social",
   },
   {
     name: "Quiz App",
@@ -277,7 +295,7 @@ export const projects = [
     tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
     image: "./projects/quiz-app.jpeg",
     link: "https://simple-quiz-application.vercel.app/",
-    github: "https://github.com/sayedmuhammed74/quiz-app",
+    github: "https://github.com/sayedmohamedd/quiz-app",
   },
   {
     name: "TEDx",
@@ -296,16 +314,16 @@ export const projects = [
       "old Portfolio to show the difference and progress with Technologies (React.js, Pure CSS)",
     image: "./projects/portfolio.png",
     tech: ["React.js", "CSS"],
-    link: "https://sayedmuhammed74.github.io/Portfolio/",
-    github: "https://github.com/sayedmuhammed74/Portfolio",
+    link: "https://sayedmohamedd.github.io/Portfolio/",
+    github: "https://github.com/sayedmohamedd/Portfolio",
   },
   {
     name: "MERN Social App",
     slug: "mern-social-app",
     description: "Full Stack Social App with MERN Technologies",
-    link: "https://full-stack-social-app.vercel.app/",
     image: "./projects/mern-social-app.png",
-    github: "https://github.com/sayedmuhammed74/mern-social-app",
+    link: "https://full-stack-social-app.vercel.app/",
+    github: "https://github.com/sayedmohamedd/mern-social-app",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
   },
   {
@@ -314,7 +332,7 @@ export const projects = [
     description:
       "Shopify E-Commerce Website with Shopify Liquid, HTML, CSS, JavaScript, and Shopify API",
     link: "https://sarabegypt.myshopify.com/",
-    github: "https://github.com/sayedmuhammed74/sarab",
+    github: "https://github.com/sayedmohamedd/sarab",
     image: "./projects/sarab.PNG" || "./projects/sarab.png",
     tech: ["Shopify Liquid", "HTML", "CSS", "JavaScript", "Shopify API"],
   },
