@@ -11,7 +11,7 @@ const Skills = () => {
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
           {skills.map((skill) => (
             <div
-              key={skill.name}
+              key={skill?.name}
               className="
                 group
                 rounded-2xl

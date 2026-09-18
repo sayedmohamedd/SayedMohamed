@@ -21,7 +21,7 @@ const Contact = () => {
               <BiLogoGmail className="text-3xl text-primary mb-3" />
               <h3 className="text-white font-semibold">Email</h3>
               <p className="text-gray-300 mt-1">
-                sayedmo.web.developer@gmail.com
+                sayedmohamedsayed026@gmail.com
               </p>
             </div>
 

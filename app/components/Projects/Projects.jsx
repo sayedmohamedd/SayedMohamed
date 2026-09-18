@@ -11,7 +11,11 @@ const Projects = () => {
 
         <div className="flex flex-wrap justify-between gap-y-8">
           {projects.map((project, index) => (
-            <Project key={index} project={project} featured={index === 0} />
+            <Project
+              key={project?.slug}
+              project={project}
+              featured={index === 0}
+            />
           ))}
         </div>
       </div>

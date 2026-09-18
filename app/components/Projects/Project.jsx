@@ -87,7 +87,9 @@ const Project = ({ project, featured = false }) => {
           duration-300
         "
       >
-        <h3 className="text-2xl font-bold mb-2 text-gray-300">{project.name}</h3>
+        <h3 className="text-2xl font-bold mb-2 text-gray-300">
+          {project.name}
+        </h3>
 
         <p className="text-gray-300 text-sm mb-4">
           {project?.description?.slice(0, 80)}...
@@ -97,7 +99,7 @@ const Project = ({ project, featured = false }) => {
         <div className="flex flex-wrap gap-2 mb-5">
           {project?.tech?.map((tech) => (
             <span
-              key={project?.slug}
+              key={tech}
               className="
                 px-3
                 py-1
