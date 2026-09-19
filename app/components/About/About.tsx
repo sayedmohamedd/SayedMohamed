@@ -74,7 +74,7 @@ const About = () => {
         {/* Image */}
         <div>
           <img
-            src="./about.jpg"
+            src="/about.jpg"
             alt="About Me"
             loading="lazy"
             className="rounded-3xl border border-white/10 shadow-2xl object-cover w-full"

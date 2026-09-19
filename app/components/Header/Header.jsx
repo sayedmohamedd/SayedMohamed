@@ -61,7 +61,7 @@ const Header = () => {
 
         <section className="col-span-12 md:col-span-10 min-h-screen flex justify-center items-center rounded-tl-3xl lg:rounded-bl-3xl relative overflow-hidden">
           <img
-            src="./cover.jpg"
+            src="/cover.jpg"
             className="absolute inset-0 w-full h-full lg:object-cover"
             alt="Cover"
           />
