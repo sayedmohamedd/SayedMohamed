@@ -65,7 +65,7 @@ const About = () => {
               <BiLogoGmail className="text-2xl text-primary" />
               <h3 className="font-medium">Email</h3>
               <p className="text-gray-300 break-all">
-                sayedmo.web.developer@gmail.com
+                sayedmohamedsayed026@gmail.com
               </p>
             </div>
           </div>

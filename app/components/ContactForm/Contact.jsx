@@ -45,6 +45,9 @@ const Contact = () => {
                 <a href={media.whatsapp} target="_blank">
                   WhatsApp
                 </a>
+                <a href={media.facebook} target="_blank">
+                  Facebook
+                </a>
               </div>
             </div>
           </div>

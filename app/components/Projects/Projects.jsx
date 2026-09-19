@@ -9,7 +9,7 @@ const Projects = () => {
           Projects
         </h2>
 
-        <div className="flex flex-wrap justify-between gap-y-8">
+        <div className="grid items-center justify-center grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project, index) => (
             <Project
               key={project?.slug}

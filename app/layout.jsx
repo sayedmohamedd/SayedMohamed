@@ -2,19 +2,18 @@ import { Poppins } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/react";
 import Script from "next/script";
-// const inter = Inter({ subsets: ['latin'] });
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["400", "600", "700"], // اختار الأوزان اللي هتستخدمها
+  weight: ["400", "600", "700"],
   display: "swap",
   variable: "--font-poppins",
 });
 
 export const metadata = {
-  title: "Sayed Mo | Front-End Developer",
+  title: "Sayed Mohamed | Full Stack Developer",
   description:
-    "Front-End Developer | MERN STACK Developer | Javascript Developer | Next.JS Developer | Node.JS Developer",
+    "Front-End Developer | Full Stack Developer | Shopify Developer | Backend Developer | MERN STACK Developer | Javascript Developer | Next.JS Developer | Node.JS Developer",
 };
 
 export default function RootLayout({ children }) {

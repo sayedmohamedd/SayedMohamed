@@ -23,7 +23,7 @@ export async function POST(req) {
     const htmlContent = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto; border: 1px solid #ddd; border-radius: 10px; overflow: hidden;">
         <div style="background: #0d6efd; padding: 15px; text-align: center;">
-          <img src="https://sayedmo.vercel.app/logo.jpg" alt="Logo" style="max-height: 50px;"/>
+          <img src="https://sayedmohamed.vercel.app/logos/name_logo.jpg" alt="Logo" style="max-height: 50px;"/>
         </div>
         <div style="padding: 20px;">
           <h2 style="color: #0d6efd;">📩 New Contact Form Submission</h2>

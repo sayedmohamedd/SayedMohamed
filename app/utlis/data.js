@@ -268,6 +268,16 @@ export const projects = [
     tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
   },
   {
+    name: "Sarab E-Commerce",
+    slug: "sarab-e-commerce",
+    description:
+      "Shopify E-Commerce Website with Shopify Liquid, HTML, CSS, JavaScript, and Shopify API",
+    link: "https://sarabegypt.myshopify.com/",
+    github: "https://github.com/sayedmohamedd/sarab",
+    image: "./projects/sarab.jpg",
+    tech: ["Shopify Liquid", "HTML", "CSS", "JavaScript", "Shopify API"],
+  },
+  {
     name: "Angular Dashbaord",
     slug: "angular-dashboard",
     description:
@@ -288,16 +298,6 @@ export const projects = [
     github: "https://github.com/sayedmuhammedd/social",
   },
   {
-    name: "Quiz App",
-    slug: "quiz-app",
-    description:
-      "Simple Quiz App with Result Table with MERN Stack Technologies",
-    tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
-    image: "./projects/quiz-app.jpeg",
-    link: "https://simple-quiz-application.vercel.app/",
-    github: "https://github.com/sayedmohamedd/quiz-app",
-  },
-  {
     name: "TEDx",
     slug: "tedx",
     description:
@@ -308,16 +308,6 @@ export const projects = [
     github: "https://github.com/sayedmohamedd/TEDx",
   },
   {
-    name: "Portfolio",
-    slug: "portfolio",
-    description:
-      "old Portfolio to show the difference and progress with Technologies (React.js, Pure CSS)",
-    image: "./projects/portfolio.png",
-    tech: ["React.js", "CSS"],
-    link: "https://sayedmohamedd.github.io/Portfolio/",
-    github: "https://github.com/sayedmohamedd/Portfolio",
-  },
-  {
     name: "MERN Social App",
     slug: "mern-social-app",
     description: "Full Stack Social App with MERN Technologies",
@@ -325,16 +315,6 @@ export const projects = [
     link: "https://full-stack-social-app.vercel.app/",
     github: "https://github.com/sayedmohamedd/mern-social-app",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
-  },
-  {
-    name: "Sarab E-Commerce",
-    slug: "sarab-e-commerce",
-    description:
-      "Shopify E-Commerce Website with Shopify Liquid, HTML, CSS, JavaScript, and Shopify API",
-    link: "https://sarabegypt.myshopify.com/",
-    github: "https://github.com/sayedmohamedd/sarab",
-    image: "./projects/sarab.jpg",
-    tech: ["Shopify Liquid", "HTML", "CSS", "JavaScript", "Shopify API"],
   },
 ];
 
@@ -354,3 +334,25 @@ export const navbar_sections = [
   { id: "#skills", name: "Skills" },
   { id: "#contact", name: "Contact Us" },
 ];
+
+// {
+//   name: "Portfolio",
+//   slug: "portfolio",
+//   description:
+//     "old Portfolio to show the difference and progress with Technologies (React.js, Pure CSS)",
+//   image: "./projects/portfolio.png",
+//   tech: ["React.js", "CSS"],
+//   link: "https://sayedmohamedd.github.io/Portfolio/",
+//   github: "https://github.com/sayedmohamedd/Portfolio",
+// },
+
+// {
+//   name: "Quiz App",
+//   slug: "quiz-app",
+//   description:
+//     "Simple Quiz App with Result Table with MERN Stack Technologies",
+//   tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
+//   image: "./projects/quiz-app.jpeg",
+//   link: "https://simple-quiz-application.vercel.app/",
+//   github: "https://github.com/sayedmohamedd/quiz-app",
+// },

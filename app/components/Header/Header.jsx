@@ -18,6 +18,7 @@ import TypeWriterComponent from "@/app/components/TypeWriterComponent";
 
 // Data
 import { media } from "@/app/utlis/data";
+import { BsWhatsapp } from "react-icons/bs";
 
 const Header = () => {
   return (
@@ -88,8 +89,19 @@ const Header = () => {
               </a>
 
               <a
+                href={media.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-6 py-3 flex items-center gap-2 rounded-xl border border-white/20 hover:border-primary hover:text-primary transition-all"
+              >
+                Let's Work Together
+                <BsWhatsapp />
+              </a>
+
+              <a
                 href={media.github}
                 target="_blank"
+                rel="noopener noreferrer"
                 className="px-6 py-3 rounded-xl border border-white/20 hover:border-primary hover:text-primary transition-all"
               >
                 GitHub
