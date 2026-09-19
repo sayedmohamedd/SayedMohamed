@@ -56,7 +56,7 @@ const Project = ({ project, featured = false }) => {
             Visit Live
           </a>
           <Link
-            href={project?.github}
+            href={`/projects/${project?.slug}`}
             className="px-4 py-2 rounded-lg border border-white/20 bg-white/10 hover:bg-white/20 transition"
           >
             Case Study
