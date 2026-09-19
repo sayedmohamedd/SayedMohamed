@@ -59,10 +59,10 @@ const Header = () => {
           </div>
         </aside>
 
-        <section className="col-span-12 md:col-span-10 min-h-screen flex justify-center items-center rounded-tl-3xl rounded-bl-3xl relative overflow-hidden">
+        <section className="col-span-12 md:col-span-10 min-h-screen flex justify-center items-center rounded-tl-3xl lg:rounded-bl-3xl relative overflow-hidden">
           <img
             src="./cover.jpg"
-            className="absolute inset-0 w-full h-full object-cover"
+            className="absolute inset-0 w-full h-full lg:object-cover"
             alt="Cover"
           />
 
@@ -84,10 +84,9 @@ const Header = () => {
             </p>
 
             <div className="flex flex-wrap justify-center gap-4 mt-8">
-              <a href="#contact" className="btn">
+              {/* <a href="#contact" className="btn">
                 Contact Me
-              </a>
-
+              </a> */}
               <a
                 href={media.whatsapp}
                 target="_blank"
@@ -97,7 +96,6 @@ const Header = () => {
                 Let's Work Together
                 <BsWhatsapp />
               </a>
-
               <a
                 href={media.github}
                 target="_blank"
@@ -106,7 +104,6 @@ const Header = () => {
               >
                 GitHub
               </a>
-
               <a
                 onClick={() => track("Resume Download")}
                 href="./Sayed Mohamed Sayed - Full Stack Developer.pdf"

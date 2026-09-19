@@ -56,10 +56,12 @@ const Form = () => {
         type: "error",
         message: "Please fill all fields correctly.",
       });
+
       return;
     }
 
     setLoading(true);
+
     setStatus({
       type: "",
       message: "",
@@ -130,7 +132,7 @@ const Form = () => {
         />
 
         <div className="grid md:grid-cols-2 gap-4">
-          <div>
+          <div className="min-w-0">
             <input
               type="email"
               name="email"
@@ -166,7 +168,11 @@ const Form = () => {
 
         {status.message && (
           <div
-            className={`rounded-xl px-4 py-3 text-sm ${status.type === "success" ? "bg-green-500/10 border border-green-500/20 text-green-400" : "bg-red-500/10 border border-red-500/20 text-red-400"}`}
+            className={`rounded-xl px-4 py-3 text-sm ${
+              status.type === "success"
+                ? "bg-green-500/10 border border-green-500/20 text-green-400"
+                : "bg-red-500/10 border border-red-500/20 text-red-400"
+            }`}
           >
             {status.message}
           </div>
