@@ -1,4 +1,4 @@
-import nodemailer from 'nodemailer';
+import nodemailer from "nodemailer";
 
 export async function POST(req) {
   try {
@@ -6,13 +6,13 @@ export async function POST(req) {
 
     if (!name || !email || !phone || !message) {
       return new Response(
-        JSON.stringify({ message: 'All fields are required' }),
-        { status: 400 }
+        JSON.stringify({ message: "All fields are required" }),
+        { status: 400 },
       );
     }
 
     const transporter = nodemailer.createTransport({
-      service: 'gmail',
+      service: "gmail",
       auth: {
         user: process.env.EMAIL_USER,
         pass: process.env.EMAIL_PASS,
@@ -23,7 +23,10 @@ export async function POST(req) {
     const htmlContent = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto; border: 1px solid #ddd; border-radius: 10px; overflow: hidden;">
         <div style="background: #0d6efd; padding: 15px; text-align: center;">
-          <img src="https://sayedmohamed.vercel.app/logos/name_logo.jpg" alt="Logo" style="max-height: 50px;"/>
+          <img
+            src="https://sayedmohamed.vercel.app/logos/name_logo.webp"
+            alt="Sayed Mohamed"
+            style="max-height: 50px; display: block; margin: auto;" />
         </div>
         <div style="padding: 20px;">
           <h2 style="color: #0d6efd;">📩 New Contact Form Submission</h2>
@@ -58,14 +61,14 @@ export async function POST(req) {
     });
 
     return new Response(
-      JSON.stringify({ message: 'Email sent successfully' }),
-      { status: 200 }
+      JSON.stringify({ message: "Email sent successfully" }),
+      { status: 200 },
     );
   } catch (error) {
-    console.error('Error sending email:', error);
+    console.error("Error sending email:", error);
     return new Response(
-      JSON.stringify({ message: 'Something went wrong', error }),
-      { status: 500 }
+      JSON.stringify({ message: "Something went wrong", error }),
+      { status: 500 },
     );
   }
 }
