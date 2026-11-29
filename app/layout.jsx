@@ -2,6 +2,7 @@ import { Poppins } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/react";
 import Script from "next/script";
+import ChatWidget from "./components/ChatWidget/ChatWidget";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -26,6 +27,7 @@ export default function RootLayout({ children }) {
         }
       >
         {children}
+        <ChatWidget />
         <Analytics />
         <Script id="clarity" strategy="afterInteractive">
           {`
