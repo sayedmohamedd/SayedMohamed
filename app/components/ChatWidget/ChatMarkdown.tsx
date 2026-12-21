@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactNode } from "react";
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 
@@ -69,16 +70,44 @@ const markdownComponents: Components = {
       {children}
     </li>
   ),
-  a: ({ href, children }) => (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="text-[#ff85a1] hover:text-primary underline underline-offset-2 break-all transition-colors"
-    >
-      {children}
-    </a>
-  ),
+  a: ({ href, children }) => {
+    // In an RTL bubble the bidi algorithm can reorder and split a link
+    // mid-token. Every link gets its own LTR isolate, and it only breaks at a
+    // clean point: an address after the @, a URL after a slash, a phone never.
+    const isEmail = Boolean(href?.startsWith("mailto:"));
+    const isPhone = Boolean(href?.startsWith("tel:"));
+    const text = typeof children === "string" ? children : null;
+
+    let label: ReactNode = children;
+
+    if (text && isEmail) {
+      const at = text.lastIndexOf("@");
+      label =
+        at > 0
+          ? [text.slice(0, at), <wbr key="at" />, text.slice(at)]
+          : text;
+    } else if (text && !isPhone) {
+      label = text.split("/").flatMap((part, index, parts) =>
+        index < parts.length - 1
+          ? [part, "/", <wbr key={index} />]
+          : [part],
+      );
+    }
+
+    return (
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        dir="ltr"
+        className={`text-[#ff85a1] hover:text-primary underline underline-offset-2 transition-colors inline-block max-w-full ${
+          isPhone ? "whitespace-nowrap" : "[overflow-wrap:anywhere]"
+        }`}
+      >
+        {label}
+      </a>
+    );
+  },
   strong: ({ children }) => (
     <strong className="font-semibold text-white">{children}</strong>
   ),
@@ -131,6 +160,19 @@ const markdownComponents: Components = {
   ),
 };
 
+// Bare international phone numbers are not autolinked by remark-gfm, so they
+// would still be split by the RTL layout. Turn them into tel: links, which the
+// anchor renderer above then keeps LTR and unbreakable.
+function linkifyPhoneNumbers(markdown: string): string {
+  return markdown.replace(
+    /(?<![\w+])(\+\d[\d\s().-]{7,}\d)(?![\w])/g,
+    (match) => {
+      const digits = match.replace(/[^\d]/g, "");
+      return `[${match}](tel:+${digits})`;
+    },
+  );
+}
+
 export default function ChatMarkdown({ content }: ChatMarkdownProps) {
   return (
     <div dir="auto" className="text-sm min-w-0 break-words">
@@ -138,7 +180,7 @@ export default function ChatMarkdown({ content }: ChatMarkdownProps) {
         remarkPlugins={[remarkGfm]}
         components={markdownComponents}
       >
-        {content}
+        {linkifyPhoneNumbers(content)}
       </ReactMarkdown>
     </div>
   );
