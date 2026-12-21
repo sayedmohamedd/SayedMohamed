@@ -84,6 +84,10 @@ export type Project = {
   link?: string;
   github?: string;
   image: string;
+  cardImage?: string;
+  cardImageWide?: string;
+  tagline?: string;
+  live?: boolean;
   tech: string[];
   features: string[];
   highlights?: string[];
@@ -96,6 +100,8 @@ export const projects: Project[] = [
     slug: "educore",
     description:
       "A full-stack e-learning marketplace built from scratch where students can discover and enroll in courses, instructors can create and manage complete learning content, and administrators can manage the entire platform. The platform includes JWT authentication with role-based access control, course creation and approval workflows, sections and lessons, video content, quizzes, assignments, learning progress tracking, reviews, payments, enrollments, instructor wallets, transactions, refunds, withdrawals, and administrative dashboards. Built with Next.js 16, NestJS, PostgreSQL, Prisma ORM, Tailwind CSS, and Zustand.",
+    tagline:
+      "A full e-learning marketplace: courses, payments, payouts.",
     overview:
       "EduCore is a complete teacher-focused e-learning marketplace designed around three main roles: students, instructors, and administrators. The platform handles the full lifecycle of courses, from instructor creation and administrative approval to student enrollment, learning progress, payments, and instructor earnings.",
     role: "Full Stack Developer",
@@ -104,6 +110,9 @@ export const projects: Project[] = [
     link: "https://educore-platform-client.vercel.app/",
     github: "https://github.com/sayedmohamedd/educore-platform",
     image: "/projects/educore.png",
+    cardImage: "/projects/cards/educore.png",
+    cardImageWide: "/projects/cards/educore-wide.png",
+    live: true,
     tech: [
       "Next.js",
       "NestJS",
@@ -153,6 +162,8 @@ export const projects: Project[] = [
     slug: "kashkoul",
     description:
       "An open Arabic learning notebook that turns everything learned into one entry with the same shape: a short summary, bullets, the terms that were unclear, the code if there is any, and one closing line on what to remember in a month. Alongside the entries it carries a library of programming errors with their cause and fix, tag browsing and search, a video-to-entry flow, and an Ask Kashkoul assistant that answers questions from the notebook and cites the entries it used.",
+    tagline:
+      "An Arabic learning notebook with a source-citing RAG assistant.",
     overview:
       "Kashkoul is written in Egyptian Arabic and built for a single reader coming back a month later: every entry is short, structured, and tagged, so an old entry can be re-read in a minute instead of re-watching the video it came from. The same corpus feeds the search, the tag pages, and the RAG assistant.",
     role: "Full Stack Developer",
@@ -160,6 +171,8 @@ export const projects: Project[] = [
     year: "2026",
     link: "https://kashkouly.vercel.app",
     image: "/projects/kashkoul.png",
+    cardImage: "/projects/cards/kashkoul.png",
+    live: true,
     tech: [
       "Next.js",
       "TypeScript",
@@ -208,6 +221,8 @@ export const projects: Project[] = [
     slug: "abdeltawab",
     description:
       "A personal site for an AI and automation engineer, built around the work itself: a terminal-style profile block with the engineer's stack and focus, skills grouped by discipline, and a numbered index of projects where each one gets its own block with the problem it solves and the exact stack behind it.",
+    tagline:
+      "A terminal-style portfolio built around the engineer's work.",
     overview:
       "The page is written for the audience that will read it, recruiters and other engineers: the profile is presented as a code block, the sections read like files, and the projects take most of the space. Content runs from multi-agent systems and RAG pipelines to an AI storytelling product.",
     role: "Developer",
@@ -215,6 +230,8 @@ export const projects: Project[] = [
     year: "2026",
     link: "https://abdeltawwab.vercel.app",
     image: "/projects/abdeltawab.png",
+    cardImage: "/projects/cards/abdeltawab.png",
+    live: true,
     tech: ["Next.js", "React", "Tailwind CSS"],
     highlights: [
       "A single-page profile with anchored sections, a terminal-styled hero, and a contact link that opens a mail draft.",
@@ -245,6 +262,8 @@ export const projects: Project[] = [
     slug: "video-editor-portfolio",
     description:
       "A cinematic portfolio website and custom content management system built for a video editor and creative professional. The public website showcases video projects, services, featured work, and an immersive video-first hero experience, while the private dashboard provides full content management for works, services, and website content. Includes Supabase authentication, PostgreSQL data management, Cloudinary video uploads, signed media uploads, CRUD operations, project statistics, featured works, service management, and a custom HUD-inspired admin interface. Built with Next.js, TypeScript, Supabase, Cloudinary, Tailwind CSS, and Lucide.",
+    tagline:
+      "A cinematic portfolio with a custom CMS behind each reel.",
     overview:
       "A custom portfolio platform combining a cinematic public-facing website with a private CMS. The system allows the owner to manage portfolio works and services without modifying the website code. The public site runs on a reel grid where every work carries its platform, format, and counts, a RAW-to-cinematic comparison player, and a three-step look at the post-production process.",
     role: "Full Stack Developer",
@@ -253,6 +272,8 @@ export const projects: Project[] = [
     link: "https://samurai-yasser.vercel.app",
     github: "https://github.com/sayedmohamedd/yasser_portfolio",
     image: "/projects/video-editor-portfolio.png",
+    cardImage: "/projects/cards/video-editor-portfolio.png",
+    live: true,
     tech: [
       "Next.js",
       "TypeScript",
@@ -303,6 +324,8 @@ export const projects: Project[] = [
     slug: "mountain-matrix",
     description:
       "Designed and developed a sleek, conversion-focused landing page for Mountain Matrix, a company that provides high-quality leads and appointment setting for roofing, solar, and home improvement businesses. Built with Next.js 15, Tailwind CSS v4, and Framer Motion, delivering excellent performance and a premium user experience.",
+    tagline:
+      "A conversion-focused landing page for a lead-gen company.",
     overview:
       "A conversion-focused landing page built from scratch for a lead generation and appointment-setting company serving home improvement businesses. The design focuses on clear messaging, strong visual hierarchy, animations, and conversion-oriented sections.",
     role: "Frontend Developer",
@@ -311,6 +334,8 @@ export const projects: Project[] = [
     link: "https://mountains-matrix-s.vercel.app/",
     github: "https://github.com/sayedmohamedd/mountain-matrix",
     image: "/projects/mountain-matrix.png",
+    cardImage: "/projects/cards/mountain-matrix.png",
+    live: true,
     tech: ["Next.js", "Tailwind CSS", "Framer Motion"],
     features: [
       "Conversion-focused landing page",
@@ -326,6 +351,8 @@ export const projects: Project[] = [
     slug: "int",
     description:
       "A startup programming company website designed to present the company's services, solutions, and digital presence through a modern responsive interface.",
+    tagline:
+      "A company website for a programming startup.",
     overview:
       "A modern company website built for a programming startup, focusing on presenting services and company information through a clean, responsive, and interactive experience.",
     role: "Frontend Developer",
@@ -334,6 +361,8 @@ export const projects: Project[] = [
     link: "https://int-firm.com/",
     github: "https://github.com/sayedmohamedd/int",
     image: "/projects/int.png",
+    cardImage: "/projects/cards/int.png",
+    live: false,
     tech: ["Next.js", "Tailwind CSS", "Framer Motion", "React Query"],
     features: [
       "Responsive company website",
@@ -348,6 +377,8 @@ export const projects: Project[] = [
     slug: "mashro3",
     description:
       "A complete online store built with React.js and Redux. Features include shopping cart management, product filtering and search, product details, offers section, and a responsive UI using Tailwind CSS.",
+    tagline:
+      "A React storefront with cart, search, and admin tools.",
     overview:
       "A full-stack e-commerce application built around a product catalog and shopping experience. The project includes both the customer-facing store and backend services for managing products and orders.",
     role: "Full Stack Developer",
@@ -356,6 +387,8 @@ export const projects: Project[] = [
     link: "https://mashro3.vercel.app/",
     github: "https://github.com/sayedmohamedd/mashro3",
     image: "/projects/e-commerce.png",
+    cardImage: "/projects/cards/e-commerce.png",
+    live: true,
     tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
     features: [
       "Product catalog",
@@ -375,6 +408,8 @@ export const projects: Project[] = [
     slug: "sarab-e-commerce",
     description:
       "A Shopify e-commerce website built using Shopify Liquid, HTML, CSS, JavaScript, and the Shopify API.",
+    tagline:
+      "A custom Shopify storefront built on Liquid.",
     overview:
       "A customized Shopify storefront developed for an e-commerce business, combining Shopify's platform capabilities with custom Liquid templates, frontend styling, JavaScript interactions, and API integration.",
     role: "Shopify Developer",
@@ -383,6 +418,8 @@ export const projects: Project[] = [
     link: "https://sarabegypt.myshopify.com/",
     github: "https://github.com/sayedmohamedd/sarab",
     image: "/projects/sarab.jpg",
+    cardImage: "/projects/cards/sarab.jpg",
+    live: false,
     tech: ["Shopify Liquid", "HTML", "CSS", "JavaScript", "Shopify API"],
     features: [
       "Custom Shopify storefront",
@@ -398,6 +435,8 @@ export const projects: Project[] = [
     slug: "tedx",
     description:
       "TEDx Beni Suef Event Website 2022 built with HTML, CSS, and JavaScript.",
+    tagline:
+      "The event site for TEDx Beni Suef 2022.",
     overview:
       "An event website created for TEDx Beni Suef 2022 to present event information, speakers, and content through a responsive and visually engaging frontend.",
     role: "Frontend Developer",
@@ -406,6 +445,8 @@ export const projects: Project[] = [
     link: "https://sayedmohamedd.github.io/TEDx/",
     github: "https://github.com/sayedmohamedd/TEDx",
     image: "/projects/tedx.png",
+    cardImage: "/projects/cards/tedx.png",
+    live: true,
     tech: ["HTML", "CSS", "JavaScript"],
     features: [
       "Event information pages",
