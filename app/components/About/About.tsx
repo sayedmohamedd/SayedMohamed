@@ -69,17 +69,16 @@ const About = () => {
           </div>
         </div>
 
-        {/* Photo slot: fixed square frame at every width, so any photo the
-            user drops in keeps the same footprint. Variant A: the backdrop is
-            cut out, the figure sits straight on the section with a soft shadow
-            and a light behind him. */}
+        {/* Photo slot: fixed square frame at every width. Variant B: the photo
+            stays whole and dissolves into the section, a tight radial mask plus
+            a bottom fade, with a light behind him and a soft shadow. */}
         <div data-about-photo className="relative w-full aspect-square">
-          <div className="pointer-events-none absolute inset-0 blur-2xl bg-[radial-gradient(ellipse_58%_52%_at_50%_34%,rgba(255,255,255,0.18),rgba(187,64,92,0.16)_42%,transparent_72%)]" />
+          <div className="pointer-events-none absolute inset-0 blur-2xl bg-[radial-gradient(ellipse_56%_52%_at_50%_34%,rgba(255,255,255,0.22),rgba(187,64,92,0.20)_44%,transparent_74%)]" />
           <img
-            src="/about-photo-cut.png"
+            src="/about-photo.jpg"
             alt="Sayed Mohamed"
             loading="lazy"
-            className="absolute inset-0 h-full w-full object-cover object-[50%_18%] drop-shadow-[0_26px_48px_rgba(0,0,0,0.85)]"
+            className="absolute inset-0 h-full w-full object-cover object-[50%_18%] drop-shadow-[0_18px_40px_rgba(0,0,0,0.75)] [mask-image:radial-gradient(ellipse_54%_60%_at_50%_40%,#000_30%,rgba(0,0,0,0.6)_58%,transparent_84%),linear-gradient(to_bottom,#000_64%,transparent_94%)] [-webkit-mask-image:radial-gradient(ellipse_54%_60%_at_50%_40%,#000_30%,rgba(0,0,0,0.6)_58%,transparent_84%),linear-gradient(to_bottom,#000_64%,transparent_94%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]"
           />
         </div>
       </div>
