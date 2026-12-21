@@ -1,77 +1,120 @@
+// What he actually does, in his own stack: built from the CV, the shipped
+// projects, and his full-stack JavaScript teaching. Kept short on purpose.
 export const services = [
   {
-    title: "Frontend Development",
+    title: "Full-Stack Product Builds",
     description:
-      "Modern, responsive, and interactive web applications using React.js, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, Zustand, and Framer Motion, with a strong focus on performance, responsive design, accessibility, and clean UI.",
+      "Complete products from the database to the interface: Next.js and React on the front, NestJS and PostgreSQL behind it, TypeScript and Prisma in between.",
   },
   {
-    title: "Backend Development",
+    title: "APIs & Data",
     description:
-      "Scalable backend applications and RESTful APIs using Node.js, Express.js, NestJS, Prisma, PostgreSQL, MongoDB, and MySQL, with authentication, authorization, validation, error handling, and database integration.",
+      "REST APIs with NestJS and Express, PostgreSQL schemas through Prisma, and authentication with JWT and role-based access.",
   },
   {
-    title: "Full Stack Web Development",
+    title: "Interfaces & Dashboards",
     description:
-      "Complete full-stack web applications using modern frontend and backend technologies, including Next.js, React.js, Node.js, NestJS, PostgreSQL, MongoDB, Prisma, and REST APIs.",
+      "Student, teacher, and admin dashboards, course builders, and storefronts in React and Next.js with TypeScript and Tailwind CSS.",
   },
   {
-    title: "E-Commerce Development",
+    title: "Teaching Full-Stack JavaScript",
     description:
-      "Custom e-commerce applications with product management, search and filtering, shopping carts, authentication, orders, payments, and responsive user experiences.",
-  },
-  {
-    title: "Shopify Development",
-    description:
-      "Custom Shopify storefronts and e-commerce experiences using Shopify Liquid, HTML, CSS, JavaScript, and Shopify APIs.",
-  },
-  {
-    title: "API & Third-Party Integration",
-    description:
-      "Integration of REST APIs and third-party services such as payment gateways, Cloudinary, email services, authentication providers, and real-time communication using Socket.io.",
+      "Teaching the JavaScript full stack: the language, the backend, and how the pieces connect into one working application.",
   },
 ];
 
+// Ordered by strength and recency: the stack used on the current full-stack
+// projects comes first, older and supporting tools come last. The Skills
+// section shows the first block and hides the rest behind "Show more".
 export const skills = [
-  // Frontend
-  {
-    name: "HTML5",
-    icon: "🌐",
-    category: "Frontend",
-  },
-  {
-    name: "CSS3",
-    icon: "🎨",
-    category: "Frontend",
-  },
-  {
-    name: "JavaScript",
-    icon: "⚡",
-    category: "Frontend",
-  },
+  // current core
   {
     name: "TypeScript",
     icon: "🔷",
-    category: "Frontend",
+    category: "Language",
   },
-  {
-    name: "React.js",
-    icon: "⚛",
-    category: "Frontend",
-  },
-
-  // Frameworks
   {
     name: "Next.js",
     icon: "▲",
     category: "Framework",
   },
   {
+    name: "React.js",
+    icon: "⚛",
+    category: "Frontend",
+  },
+  {
+    name: "Node.js",
+    icon: "🟢",
+    category: "Backend",
+  },
+  {
     name: "NestJS",
     icon: "🐱",
-    category: "Framework",
+    category: "Backend",
+  },
+  {
+    name: "PostgreSQL",
+    icon: "🐘",
+    category: "Database",
+  },
+  {
+    name: "Prisma",
+    icon: "◼",
+    category: "ORM",
+  },
+  {
+    name: "Supabase",
+    icon: "🟩",
+    category: "Backend as a Service",
+  },
+  {
+    name: "REST API",
+    icon: "🔌",
+    category: "Backend",
+  },
+  {
+    name: "LLM APIs",
+    icon: "🤖",
+    category: "AI",
+  },
+  {
+    name: "RAG",
+    icon: "🧠",
+    category: "AI",
+  },
+  {
+    name: "Tailwind CSS",
+    icon: "💨",
+    category: "Styling",
   },
 
-  // State Management
+  // also used on shipped projects
+  {
+    name: "MongoDB",
+    icon: "🍃",
+    category: "Database",
+  },
+  {
+    name: "JavaScript",
+    icon: "⚡",
+    category: "Language",
+  },
+  {
+    name: "Express.js",
+    icon: "🚀",
+    category: "Backend",
+  },
+  {
+    name: "Jest",
+    icon: "🧪",
+    category: "Testing",
+  },
+  {
+    name: "Socket.io",
+    icon: "🔄",
+    category: "Backend",
+  },
   {
     name: "Redux Toolkit",
     icon: "🛠",
@@ -82,42 +125,6 @@ export const skills = [
     icon: "🐻",
     category: "State Management",
   },
-
-  // Styling & UI
-  {
-    name: "Tailwind CSS",
-    icon: "💨",
-    category: "Styling",
-  },
-  {
-    name: "Framer Motion",
-    icon: "🎬",
-    category: "Animation",
-  },
-
-  // Backend
-  {
-    name: "Node.js",
-    icon: "🟢",
-    category: "Backend",
-  },
-  {
-    name: "Express.js",
-    icon: "🚀",
-    category: "Backend",
-  },
-  {
-    name: "REST API",
-    icon: "🔌",
-    category: "Backend",
-  },
-  {
-    name: "Socket.io",
-    icon: "🔄",
-    category: "Backend",
-  },
-
-  // Authentication
   {
     name: "JWT",
     icon: "🔐",
@@ -128,49 +135,28 @@ export const skills = [
     icon: "🔑",
     category: "Authentication",
   },
-
-  // Database
-  {
-    name: "MongoDB",
-    icon: "🍃",
-    category: "Database",
-  },
-  {
-    name: "PostgreSQL",
-    icon: "🐘",
-    category: "Database",
-  },
   {
     name: "MySQL",
     icon: "🗄",
     category: "Database",
   },
   {
-    name: "Prisma",
-    icon: "◼",
-    category: "Database",
-  },
-
-  // API & Data Fetching
-  {
-    name: "Axios",
-    icon: "📡",
-    category: "Tools",
+    name: "TypeORM",
+    icon: "🧱",
+    category: "ORM",
   },
   {
-    name: "React Query",
-    icon: "🔄",
-    category: "Tools",
+    name: "Zod",
+    icon: "✅",
+    category: "Validation",
   },
 
-  // Cloud & Services
+  // tools
   {
     name: "Cloudinary",
     icon: "☁️",
     category: "Tools",
   },
-
-  // Tools
   {
     name: "Git",
     icon: "📦",
@@ -187,12 +173,35 @@ export const skills = [
     category: "Tools",
   },
   {
+    name: "Framer Motion",
+    icon: "🎬",
+    category: "Animation",
+  },
+  {
+    name: "React Query",
+    icon: "🔄",
+    category: "Tools",
+  },
+  {
+    name: "Axios",
+    icon: "📡",
+    category: "Tools",
+  },
+  {
+    name: "HTML5",
+    icon: "🌐",
+    category: "Frontend",
+  },
+  {
+    name: "CSS3",
+    icon: "🎨",
+    category: "Frontend",
+  },
+  {
     name: "Python",
     icon: "🐍",
     category: "Tools",
   },
-
-  // Design
   {
     name: "Figma",
     icon: "🎯",
@@ -213,6 +222,8 @@ export type Project = {
   image: string;
   tech: string[];
   features: string[];
+  highlights?: string[];
+  sections?: { title: string; body: string }[];
 };
 
 export const projects: Project[] = [
@@ -238,6 +249,26 @@ export const projects: Project[] = [
       "Tailwind CSS",
       "Zustand",
     ],
+    highlights: [
+      "Built the whole platform: the Next.js front end, the NestJS API, and the PostgreSQL schema behind both.",
+      "JWT authentication with access and refresh tokens, and role-based access for students, instructors, and admins.",
+      "A full course builder: sections, lessons, video, quizzes, and assignments, with an admin approval step before publishing.",
+      "The money side: payments, enrollments, instructor wallets, transactions, refunds, and withdrawals.",
+    ],
+    sections: [
+      {
+        title: "Three roles, one API",
+        body: "Students browse and enroll, instructors build and publish courses, admins approve content and run the platform. Every dashboard sits on the same NestJS API, and each request is checked against the role before it touches data.",
+      },
+      {
+        title: "Course structure",
+        body: "A course is built from sections and lessons, with video, quizzes, and assignments attached to the lessons. Instructors submit a course for review, and it only reaches the catalog after an admin approves it.",
+      },
+      {
+        title: "Enrollment and earnings",
+        body: "Enrollments and payments are recorded together, and instructor earnings land in a wallet with its own transaction history. Refunds and withdrawal requests are handled from the same ledger, so balances always match what happened.",
+      },
+    ],
     features: [
       "JWT authentication with access and refresh tokens",
       "Role-based access control for students, instructors, and admins",
@@ -254,16 +285,108 @@ export const projects: Project[] = [
     ],
   },
   {
+    name: "Kashkoul",
+    slug: "kashkoul",
+    description:
+      "An open Arabic learning notebook that turns everything learned into one entry with the same shape: a short summary, bullets, the terms that were unclear, the code if there is any, and one closing line on what to remember in a month. Alongside the entries it carries a library of programming errors with their cause and fix, tag browsing and search, a video-to-entry flow, and an Ask Kashkoul assistant that answers questions from the notebook and cites the entries it used.",
+    overview:
+      "Kashkoul is written in Egyptian Arabic and built for a single reader coming back a month later: every entry is short, structured, and tagged, so an old entry can be re-read in a minute instead of re-watching the video it came from. The same corpus feeds the search, the tag pages, and the RAG assistant.",
+    role: "Full Stack Developer",
+    type: "Learning Platform + RAG Assistant",
+    year: "2026",
+    link: "https://kashkouly.vercel.app",
+    image: "/projects/kashkoul.png",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "RAG",
+      "LLM APIs",
+    ],
+    highlights: [
+      "A Next.js app with server-rendered entries, per-entry pages, tag pages, and a generated sitemap.",
+      "Entries and solutions stored in PostgreSQL on Supabase, with tags, dates, and search across both.",
+      "Ask Kashkoul: a RAG assistant behind /api/ask that answers from the notebook's own entries and returns the sources it used.",
+      "An error library where each problem is written the way it appeared, with the cause and the fix.",
+    ],
+    sections: [
+      {
+        title: "Ask Kashkoul",
+        body: "A question goes to the assistant endpoint, the notebook's own entries are searched for the parts that matter, and the answer is built from those parts only. Every answer comes back with links to the entries it used, so a claim can be checked instead of trusted.",
+      },
+      {
+        title: "One shape for every entry",
+        body: "Each entry carries a date, tags, a short summary, bullets, the terms that were unclear, and the code if there is any, then closes with one line on what to remember later. The same structure everywhere is what makes a month-old entry readable in a minute.",
+      },
+      {
+        title: "Video in, entry out",
+        body: "Adding a video link returns a summary split into chapters in the video's own order, ready to be edited before it is published as an entry.",
+      },
+      {
+        title: "The error library",
+        body: "Every problem hit while working gets written down the way it appeared, with the cause and the fix, tagged by tool and error. Pasting an error into the page brings back the closest solutions already written.",
+      },
+    ],
+    features: [
+      "One entry format: summary, bullets, terms, and code",
+      "Ask Kashkoul: answers from the entries with cited sources",
+      "Error library: the error as it appeared, the cause, the fix",
+      "Paste an error and get the closest written solutions",
+      "Video to entry: a link becomes a chaptered summary",
+      "Tag browsing and search across entries and solutions",
+      "Per-entry pages, a sitemap, and an Arabic RTL interface",
+    ],
+  },
+  {
+    name: "Abdeltawab Ahmed",
+    slug: "abdeltawab",
+    description:
+      "A personal site for an AI and automation engineer, built around the work itself: a terminal-style profile block with the engineer's stack and focus, skills grouped by discipline, and a numbered index of projects where each one gets its own block with the problem it solves and the exact stack behind it.",
+    overview:
+      "The page is written for the audience that will read it, recruiters and other engineers: the profile is presented as a code block, the sections read like files, and the projects take most of the space. Content runs from multi-agent systems and RAG pipelines to an AI storytelling product.",
+    role: "Developer",
+    type: "Personal Portfolio",
+    year: "2026",
+    link: "https://abdeltawwab.vercel.app",
+    image: "/projects/abdeltawab.png",
+    tech: ["Next.js", "React", "Tailwind CSS"],
+    highlights: [
+      "A single-page profile with anchored sections, a terminal-styled hero, and a contact link that opens a mail draft.",
+      "Skills grouped into Core & ML, Agentic AI & LLMs, and Cloud & MLOps.",
+      "A numbered project index with per-project stack tags, covering multi-agent systems, RAG pipelines, and an AI SaaS product.",
+    ],
+    sections: [
+      {
+        title: "Reading like a repo",
+        body: "The profile is a code block and the sections read like files, so the page speaks the language of the engineers reading it without any extra decoration.",
+      },
+      {
+        title: "Projects first",
+        body: "Most of the page is the work. Each project keeps its number, the problem it solves, and the exact tools used on it, so a reader can skip straight to the one that matters to them.",
+      },
+    ],
+    features: [
+      "Terminal-style profile block with role, stack, and focus",
+      "Skills grouped into Core & ML, Agentic AI & LLMs, and Cloud & MLOps",
+      "Numbered project index with per-project stack tags",
+      "Case blocks for multi-agent systems, RAG pipelines, and an AI SaaS product",
+      "Direct email contact from the page",
+      "Responsive layout with anchored navigation",
+    ],
+  },
+  {
     name: "Video Editor Portfolio",
     slug: "video-editor-portfolio",
     description:
       "A cinematic portfolio website and custom content management system built for a video editor and creative professional. The public website showcases video projects, services, featured work, and an immersive video-first hero experience, while the private dashboard provides full content management for works, services, and website content. Includes Supabase authentication, PostgreSQL data management, Cloudinary video uploads, signed media uploads, CRUD operations, project statistics, featured works, service management, and a custom HUD-inspired admin interface. Built with Next.js, TypeScript, Supabase, Cloudinary, Tailwind CSS, and Lucide.",
     overview:
-      "A custom portfolio platform combining a cinematic public-facing website with a private CMS. The system allows the owner to manage portfolio works and services without modifying the website code.",
+      "A custom portfolio platform combining a cinematic public-facing website with a private CMS. The system allows the owner to manage portfolio works and services without modifying the website code. The public site runs on a reel grid where every work carries its platform, format, and counts, a RAW-to-cinematic comparison player, and a three-step look at the post-production process.",
     role: "Full Stack Developer",
     type: "Portfolio + CMS",
     year: "2026",
-    link: "https://yasser-alpha.vercel.app/",
+    link: "https://samurai-yasser.vercel.app",
     github: "https://github.com/sayedmohamedd/yasser_portfolio",
     image: "/projects/video-editor-portfolio.png",
     tech: [
@@ -275,6 +398,27 @@ export const projects: Project[] = [
       "Tailwind CSS",
       "Lucide",
     ],
+    highlights: [
+      "A reel grid built from the CMS: each work brings its own platform, format, views, and engagement counts.",
+      "A RAW-to-cinematic comparison player that shows the same frame before and after the grade.",
+      "A three-step process section: final grade, VFX, and animation.",
+      "A private dashboard with Supabase auth, works and services CRUD, featured works, and statistics.",
+      "Cloudinary video uploads with signed media uploads, so media never passes through the app server.",
+    ],
+    sections: [
+      {
+        title: "The reel, from the database",
+        body: "Every block on the public grid is a row the owner created in the dashboard: thumbnail, platform, format, counts, and the video itself. Adding a new work means filling a form, not touching the code.",
+      },
+      {
+        title: "Raw against final",
+        body: "A comparison player holds the same shot twice, ungraded and graded, so a visitor can drag between them and see what the grade actually does.",
+      },
+      {
+        title: "The dashboard",
+        body: "A HUD-inspired admin interface behind Supabase authentication: works, services, featured items, and the numbers for each. Uploads go to Cloudinary through signed requests, and the public site reads the result.",
+      },
+    ],
     features: [
       "Custom content management system",
       "Supabase authentication",
@@ -285,6 +429,8 @@ export const projects: Project[] = [
       "Featured works management",
       "Project statistics",
       "Custom HUD-inspired admin dashboard",
+      "Reel grid with platform, format, and view counts",
+      "RAW-to-cinematic comparison player",
       "Responsive cinematic portfolio website",
     ],
   },
@@ -384,6 +530,34 @@ export const projects: Project[] = [
     ],
   },
   {
+    name: "TEDx",
+    slug: "tedx",
+    description:
+      "TEDx Beni Suef Event Website 2022 built with HTML, CSS, and JavaScript.",
+    overview:
+      "An event website created for TEDx Beni Suef 2022 to present event information, speakers, and content through a responsive and visually engaging frontend.",
+    role: "Frontend Developer",
+    type: "Event Website",
+    year: "2022",
+    link: "https://sayedmohamedd.github.io/TEDx/",
+    github: "https://github.com/sayedmohamedd/TEDx",
+    image: "/projects/tedx.png",
+    tech: ["HTML", "CSS", "JavaScript"],
+    features: [
+      "Event information pages",
+      "Responsive design",
+      "Speaker and event sections",
+      "Interactive frontend elements",
+      "Mobile-friendly layout",
+    ],
+  },
+
+  // Hidden from the grid on purpose: these three are older practice projects and
+  // they were pulling attention away from the current full-stack work. They are
+  // commented out instead of deleted, so restoring any of them is just removing
+  // the comment markers around its object.
+  /*
+  {
     name: "Angular Dashboard",
     slug: "angular-dashboard",
     description:
@@ -428,28 +602,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: "TEDx",
-    slug: "tedx",
-    description:
-      "TEDx Beni Suef Event Website 2022 built with HTML, CSS, and JavaScript.",
-    overview:
-      "An event website created for TEDx Beni Suef 2022 to present event information, speakers, and content through a responsive and visually engaging frontend.",
-    role: "Frontend Developer",
-    type: "Event Website",
-    year: "2022",
-    link: "https://sayedmohamedd.github.io/TEDx/",
-    github: "https://github.com/sayedmohamedd/TEDx",
-    image: "/projects/tedx.png",
-    tech: ["HTML", "CSS", "JavaScript"],
-    features: [
-      "Event information pages",
-      "Responsive design",
-      "Speaker and event sections",
-      "Interactive frontend elements",
-      "Mobile-friendly layout",
-    ],
-  },
-  {
     name: "MERN Social App",
     slug: "mern-social-app",
     description:
@@ -473,6 +625,7 @@ export const projects: Project[] = [
       "Responsive React interface",
     ],
   },
+  */
 ];
 
 export const media = {

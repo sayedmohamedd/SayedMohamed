@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
   BsArrowLeft,
+  BsArrowRight,
   BsArrowUpRight,
   BsGithub,
   BsWhatsapp,
@@ -39,11 +40,14 @@ export async function generateMetadata({
 const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
   const { slug } = await params;
 
-  const project = projects.find((project) => project?.slug === slug);
+  const projectIndex = projects.findIndex((project) => project?.slug === slug);
+  const project = projects[projectIndex];
 
   if (!project) {
     notFound();
   }
+
+  const nextProject = projects[(projectIndex + 1) % projects.length];
 
   return (
     <main className="min-h-screen bg-dark text-white">
@@ -81,7 +85,13 @@ const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           {/* Content */}
           <div>
-            <p className="text-primary font-medium mb-3">Featured Project</p>
+            <p className="text-sm text-gray-500 mb-4">
+              <Link href="/#projects" className="hover:text-primary">
+                Projects
+              </Link>
+              <span className="mx-2">/</span>
+              <span className="text-gray-400">{project?.name}</span>
+            </p>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
               {project?.name}
@@ -91,8 +101,27 @@ const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
               {project?.description}
             </p>
 
+            {/* Meta */}
+            <div className="flex flex-wrap gap-2 mt-6">
+              {project?.role && (
+                <span className="px-3 py-1.5 rounded-full text-sm bg-primary/10 border border-primary/30 text-primary">
+                  {project?.role}
+                </span>
+              )}
+              {project?.type && (
+                <span className="px-3 py-1.5 rounded-full text-sm bg-white/5 border border-white/10 text-gray-300">
+                  {project?.type}
+                </span>
+              )}
+              {project?.year && (
+                <span className="px-3 py-1.5 rounded-full text-sm bg-white/5 border border-white/10 text-gray-300">
+                  {project?.year}
+                </span>
+              )}
+            </div>
+
             {/* Tech */}
-            <div className="flex flex-wrap gap-2 mt-7">
+            <div className="flex flex-wrap gap-2 mt-4">
               {project?.tech?.map((tech) => (
                 <span
                   key={tech}
@@ -146,9 +175,9 @@ const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
         </div>
       </section>
 
-      {/* Overview */}
+      {/* Overview + info */}
       <section className="container mx-auto px-5 py-12 md:py-20">
-        <div className="grid lg:grid-cols-3 gap-8">
+        <div className="grid lg:grid-cols-3 gap-8 items-start">
           {/* Main Overview */}
           <div className="lg:col-span-2">
             <h2 className="text-3xl md:text-4xl font-medium border-l-8 px-3 mb-8 border-primary">
@@ -167,7 +196,7 @@ const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
           </div>
 
           {/* Project Info */}
-          <div>
+          <div className="lg:sticky lg:top-24">
             <div className="bg-white/5 border border-white/10 rounded-2xl p-6">
               <h3 className="text-xl font-semibold mb-6">Project Info</h3>
 
@@ -176,6 +205,13 @@ const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
                   <p className="text-sm text-gray-500 mb-1">Project</p>
                   <p className="text-gray-200">{project?.name}</p>
                 </div>
+
+                {project?.role && (
+                  <div>
+                    <p className="text-sm text-gray-500 mb-1">Role</p>
+                    <p className="text-gray-200">{project?.role}</p>
+                  </div>
+                )}
 
                 <div>
                   <p className="text-sm text-gray-500 mb-1">Technology</p>
@@ -195,14 +231,82 @@ const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
                     <p className="text-gray-200">{project?.year}</p>
                   </div>
                 )}
+
+                {project?.link && (
+                  <div>
+                    <p className="text-sm text-gray-500 mb-1">Live</p>
+                    <a
+                      href={project?.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-primary hover:underline break-all"
+                    >
+                      {project?.link?.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+                      <BsArrowUpRight className="shrink-0" />
+                    </a>
+                  </div>
+                )}
               </div>
             </div>
           </div>
         </div>
       </section>
 
+      {/* What I built */}
+      {(project?.highlights?.length ?? 0) > 0 && (
+        <section className="container mx-auto px-5 py-12 md:py-20">
+          <h2 className="text-3xl md:text-4xl font-medium border-l-8 px-3 mb-10 border-primary">
+            What I Built
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {project?.highlights?.map((highlight, index) => (
+              <div
+                key={index}
+                className="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition-all duration-300 hover:border-primary"
+              >
+                <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-primary" />
+
+                <p className="text-gray-300 leading-7">{highlight}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Inside the build */}
+      {(project?.sections?.length ?? 0) > 0 && (
+        <section className="container mx-auto px-5 py-12 md:py-20">
+          <h2 className="text-3xl md:text-4xl font-medium border-l-8 px-3 mb-10 border-primary">
+            Inside the Build
+          </h2>
+
+          <div className="space-y-5">
+            {project?.sections?.map((section, index) => (
+              <div
+                key={section.title}
+                className="grid md:grid-cols-3 gap-4 md:gap-8 rounded-2xl border border-white/10 bg-white/[0.03] p-6 md:p-8 transition-all duration-300 hover:border-primary"
+              >
+                <div className="flex items-start gap-3">
+                  <span className="text-sm font-semibold text-primary">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <h3 className="text-lg font-semibold text-white">
+                    {section.title}
+                  </h3>
+                </div>
+
+                <p className="md:col-span-2 text-gray-300 leading-8">
+                  {section.body}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Features */}
-      {project?.features?.length > 0 && (
+      {(project?.features?.length ?? 0) > 0 && (
         <section className="container mx-auto px-5 py-12 md:py-20">
           <h2 className="text-3xl md:text-4xl font-medium border-l-8 px-3 mb-10 border-primary">
             Key Features
@@ -235,6 +339,23 @@ const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
             loading="lazy"
           />
         </div>
+      </section>
+
+      {/* Next project */}
+      <section className="container mx-auto px-5 pb-12 md:pb-20">
+        <Link
+          href={`/projects/${nextProject?.slug}`}
+          className="group flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-6 md:p-8 transition-all duration-300 hover:border-primary"
+        >
+          <div>
+            <p className="text-sm text-gray-500 mb-1">Next project</p>
+            <p className="text-xl md:text-2xl font-semibold group-hover:text-primary transition-colors">
+              {nextProject?.name}
+            </p>
+          </div>
+
+          <BsArrowRight className="text-2xl text-gray-400 group-hover:text-primary group-hover:translate-x-1 transition-all" />
+        </Link>
       </section>
 
       {/* CTA */}

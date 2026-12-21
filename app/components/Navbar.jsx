@@ -5,11 +5,13 @@ import { useRef } from "react";
 import { track } from "@vercel/analytics";
 
 // Icons
-import { AiOutlineUnorderedList } from "react-icons/ai";
+import { AiOutlineUnorderedList, AiOutlineClose } from "react-icons/ai";
 import { navbar_sections } from "../utlis/data";
 
+const CV_PATH = "/Sayed Mohamed Sayed - Full Stack Developer.pdf";
+
 const Nav = () => {
-  const [toggleDropMenu, setToggleDropMenu] = useState(false);
+  const [openDrawer, setOpenDrawer] = useState(false);
   const navBar = useRef(null);
 
   const [navTag, setNavTag] = useState("#about");
@@ -30,94 +32,127 @@ const Nav = () => {
     };
   }, []);
 
+  // close the drawer with Escape and lock the page behind it
+  useEffect(() => {
+    if (!openDrawer) return;
+
+    const handleKey = (event) => {
+      if (event.key === "Escape") setOpenDrawer(false);
+    };
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", handleKey);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", handleKey);
+    };
+  }, [openDrawer]);
+
+  const closeDrawer = () => setOpenDrawer(false);
+
   return (
-    <nav
-      className={`fixed top-0 z-20 -translate-y-full w-full duration-150 ease-in opacity-90 bg-dark`}
-      ref={navBar}
-    >
-      <div className="container relative mx-auto flex justify-between items-center px-5 py-1 h-full text-white">
-        <div>
-          <h1 className="text-center text-xl font-semibold">
-            <a href="#home">
+    <>
+      <nav
+        className={`fixed top-0 z-20 -translate-y-full w-full duration-150 ease-in opacity-90 bg-dark`}
+        ref={navBar}
+      >
+        <div className="container relative mx-auto flex justify-between items-center px-5 py-1 h-full text-white">
+          <div>
+            <h1 className="text-center text-xl font-semibold">
+              <a href="#home">
+                Sayed<span className="ml-1.5 text-primary">Mo</span>
+              </a>
+            </h1>
+            <p className="text-lg">web developer</p>
+          </div>
+
+          <button
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded={openDrawer}
+            aria-controls="side-drawer"
+            onClick={() => setOpenDrawer(true)}
+            className="flex items-center gap-2 rounded-xl border border-white/15 px-3 py-2 text-white transition-all duration-300 hover:border-primary hover:text-primary"
+          >
+            <AiOutlineUnorderedList className="text-2xl" />
+            <span className="hidden sm:inline text-sm font-medium">Menu</span>
+          </button>
+        </div>
+      </nav>
+
+      {/* backdrop */}
+      <div
+        onClick={closeDrawer}
+        aria-hidden="true"
+        className={`fixed inset-0 z-[55] bg-black/60 backdrop-blur-sm transition-opacity duration-300 ${
+          openDrawer ? "opacity-100" : "pointer-events-none opacity-0"
+        }`}
+      />
+
+      {/* side drawer */}
+      <aside
+        id="side-drawer"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Site navigation"
+        className={`fixed top-0 right-0 z-[60] flex h-full w-[86vw] max-w-sm flex-col bg-dark text-white shadow-2xl shadow-black/50 border-l border-white/10 transition-transform duration-300 ease-out ${
+          openDrawer ? "translate-x-0" : "translate-x-full"
+        }`}
+      >
+        <div className="flex items-center justify-between border-b border-white/10 px-6 py-5">
+          <div>
+            <p className="text-xl font-semibold">
               Sayed<span className="ml-1.5 text-primary">Mo</span>
-            </a>
-          </h1>
-          <p className="text-lg">web developer</p>
+            </p>
+            <p className="text-sm text-gray-400">web developer</p>
+          </div>
+
+          <button
+            type="button"
+            aria-label="Close navigation menu"
+            onClick={closeDrawer}
+            className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 transition-all duration-300 hover:border-primary hover:text-primary"
+          >
+            <AiOutlineClose className="text-xl" />
+          </button>
         </div>
 
-        {/* nav links for desktop */}
-        <ul className="hidden md:flex gap-6 text-lg py-2">
-          {navbar_sections.map((el) => (
-            <li
-              key={el.id}
-              className={`${navTag === el.id ? "active flex items-center" : ""} flex items-center`}
-            >
+        <ul className="flex flex-1 flex-col gap-1 overflow-y-auto px-4 py-6">
+          {navbar_sections.map((el, index) => (
+            <li key={el.id}>
               <a
                 href={el.id}
-                onClick={() => setNavTag(el.id)}
-                className="font-medium duration-75 ease-in hover:text-primary"
+                onClick={() => {
+                  setNavTag(el.id);
+                  closeDrawer();
+                }}
+                className={`group flex items-center gap-4 rounded-xl px-3 py-3 text-lg font-medium transition-all duration-200 hover:bg-white/5 hover:text-primary ${
+                  navTag === el.id ? "text-primary" : "text-gray-200"
+                }`}
               >
+                <span className="text-xs font-semibold tracking-widest text-primary/70">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
                 {el.name}
               </a>
             </li>
           ))}
-
-          <li>
-            <a
-              onClick={() => track("Resume Download")}
-              href="./Sayed Mohamed Sayed - Full Stack Developer.pdf"
-              className="btn"
-              download
-            >
-              Resume
-            </a>
-          </li>
         </ul>
 
-        {/* icons for mobile devices */}
-        <AiOutlineUnorderedList
-          className="cursor-pointer text-3xl md:hidden"
-          onClick={() => setToggleDropMenu((prev) => !prev)}
-        />
-        {/* drop menu for mobile devices */}
-        <ul
-          className={`${
-            toggleDropMenu ? "translate-y-0" : "opacity-0 -translate-y-full"
-          } flex items-center transition-all duration-300 absolute right-0 -z-10 top-16 w-full flex-col rounded-bl-md rounded-br-md gap-3 text-center p-5 bg-dark`}
-        >
-          <li className="text-lg font-bold cursor-pointer hover:text-gray-500 transition-all">
-            <a href="#about" onClick={() => setToggleDropMenu(false)}>
-              About
-            </a>
-          </li>
-          <li className="text-lg font-bold cursor-pointer hover:text-gray-500 transition-all">
-            <a href="#services" onClick={() => setToggleDropMenu(false)}>
-              Services
-            </a>
-          </li>
-          <li className="text-lg font-bold cursor-pointer hover:text-gray-500 transition-all">
-            <a href="#projects" onClick={() => setToggleDropMenu(false)}>
-              Projects
-            </a>
-          </li>
-          <li className="text-lg font-bold cursor-pointer hover:text-gray-500 transition-all">
-            <a href="#contact" onClick={() => setToggleDropMenu(false)}>
-              Contact Us
-            </a>
-          </li>
-          <li className="text-lg font-bold cursor-pointer hover:text-gray-500 transition-all">
-            <button
-              className="rounded-lg font-medium px-3.5 py-1.5 bg-primary text-white"
-              onClick={() => setToggleDropMenu(false)}
-            >
-              <a href="./Sayed Mohamed Sayed.pdf" download>
-                Download CV
-              </a>
-            </button>
-          </li>
-        </ul>
-      </div>
-    </nav>
+        <div className="border-t border-white/10 p-4">
+          <a
+            onClick={() => track("Resume Download")}
+            href={CV_PATH}
+            download
+            className="btn w-full"
+          >
+            Resume
+          </a>
+        </div>
+      </aside>
+    </>
   );
 };
 
