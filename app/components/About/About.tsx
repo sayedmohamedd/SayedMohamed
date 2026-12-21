@@ -54,21 +54,17 @@ const About = () => {
           </a>
 
           {/* Contact Cards */}
-          <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-primary transition-all duration-300 flex flex-col items-center gap-3">
+          <div className="flex items-stretch gap-3 md:gap-4">
+            <div className="bg-white/5 border border-white/10 rounded-2xl px-3 py-4 md:p-5 hover:border-primary transition-all duration-300 flex flex-1 min-w-0 flex-col items-center gap-3">
               <BsFillTelephoneFill className="text-xl text-primary" />
               <h3 className="font-medium">Phone</h3>
-              <p className="text-gray-300">+20 110 212 8186</p>
+              <p className="text-center text-gray-300 text-[12px] sm:text-sm md:text-base whitespace-nowrap">+20 110 212 8186</p>
             </div>
 
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-primary transition-all duration-300 flex flex-col items-center gap-3">
+            <div className="bg-white/5 border border-white/10 rounded-2xl px-2 py-4 md:p-5 hover:border-primary transition-all duration-300 flex shrink-0 flex-col items-center gap-3">
               <BiLogoGmail className="text-2xl text-primary" />
               <h3 className="font-medium">Email</h3>
-              <p className="text-center text-gray-300 text-[12px] tracking-tighter">
-                <span className="whitespace-nowrap">sayedmohamedsayed026</span>
-                <wbr />
-                <span className="whitespace-nowrap">@gmail.com</span>
-              </p>
+              <p className="text-center text-gray-300 tracking-tighter whitespace-nowrap text-[9px] sm:text-[10px] md:text-[11px] lg:text-[12px]">sayedmohamedsayed026@gmail.com</p>
             </div>
           </div>
         </div>
