@@ -78,8 +78,8 @@ const Header = () => {
             <TypeWriterComponent />
 
             <p className="max-w-2xl mx-auto text-gray-300 leading-8 mt-5">
-              Building scalable web applications using MERN Stack, Next.js and
-              Shopify with a focus on performance, clean architecture and user
+              Building production web applications with TypeScript, Next.js,
+              NestJS and PostgreSQL, focused on clean architecture and user
               experience.
             </p>
 

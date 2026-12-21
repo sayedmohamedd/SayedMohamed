@@ -16,7 +16,7 @@ export const VERIFIED_PROFILE = {
     "Faculty of Science, Department of Computer Science and Mathematics, Helwan University, 2019 to 2023.",
   languages: "Arabic (native), English (B2).",
   summary:
-    "Full Stack Developer with experience building scalable web applications using React, Next.js, Node.js, Express, NestJS, PostgreSQL, Prisma, and MongoDB. Focused on performance, clean architecture, modern UI, and great user experience.",
+    "Full Stack Developer with experience building production web applications using TypeScript, Next.js, Node.js, NestJS, PostgreSQL, Prisma, and MongoDB. Focused on clean architecture, modern UI, and great user experience.",
   contact: {
     email: "sayedmohamedsayed026@gmail.com",
     phone: "+20 110 212 8186",

@@ -15,10 +15,10 @@ const About = () => {
             <span className="text-primary">Full Stack Developer</span>
           </p>
           <p className="leading-8 text-gray-300">
-            Full Stack Developer with experience building scalable web
-            applications using React, Next.js, Node.js, Express, and MongoDB. I
-            enjoy transforming ideas into high-performance products with clean
-            architecture, modern UI, and great user experience.
+            Full Stack Developer with experience building production web
+            applications using TypeScript, Next.js, Node.js, NestJS, PostgreSQL
+            and Prisma. I enjoy transforming ideas into high-performance products
+            with clean architecture, modern UI, and great user experience.
           </p>
 
           {/* Stats */}
