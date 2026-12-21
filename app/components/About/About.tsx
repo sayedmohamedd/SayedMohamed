@@ -70,18 +70,16 @@ const About = () => {
         </div>
 
         {/* Photo slot: fixed square frame at every width, so any photo the
-            user drops in keeps the same footprint. The photo fills the frame
-            and is cropped from the top, which keeps a portrait head in the
-            upper part of the frame instead of centred and cut. */}
-        <div
-          data-about-photo
-          className="relative w-full aspect-square overflow-hidden rounded-3xl border border-white/10 shadow-2xl"
-        >
+            user drops in keeps the same footprint. Variant A: the backdrop is
+            cut out, the figure sits straight on the section with a soft shadow
+            and a light behind him. */}
+        <div data-about-photo className="relative w-full aspect-square">
+          <div className="pointer-events-none absolute inset-0 blur-2xl bg-[radial-gradient(ellipse_58%_52%_at_50%_34%,rgba(255,255,255,0.18),rgba(187,64,92,0.16)_42%,transparent_72%)]" />
           <img
-            src="/about-photo.jpg"
+            src="/about-photo-cut.png"
             alt="Sayed Mohamed"
             loading="lazy"
-            className="absolute inset-0 h-full w-full object-cover object-[50%_18%]"
+            className="absolute inset-0 h-full w-full object-cover object-[50%_18%] drop-shadow-[0_26px_48px_rgba(0,0,0,0.85)]"
           />
         </div>
       </div>
