@@ -69,13 +69,19 @@ const About = () => {
           </div>
         </div>
 
-        {/* Image */}
-        <div>
+        {/* Photo slot: fixed square frame at every width, so any photo the
+            user drops in keeps the same footprint. The photo fills the frame
+            and is cropped from the top, which keeps a portrait head in the
+            upper part of the frame instead of centred and cut. */}
+        <div
+          data-about-photo
+          className="relative w-full aspect-square overflow-hidden rounded-3xl border border-white/10 shadow-2xl"
+        >
           <img
-            src="/about.jpg"
-            alt="About Me"
+            src="/about-photo.jpg"
+            alt="Sayed Mohamed"
             loading="lazy"
-            className="rounded-3xl border border-white/10 shadow-2xl object-cover w-full"
+            className="absolute inset-0 h-full w-full object-cover object-[50%_18%]"
           />
         </div>
       </div>

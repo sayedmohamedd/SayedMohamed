@@ -24,13 +24,13 @@ const Header = () => {
   return (
     <header className="bg-dark" id="home">
       <div className="grid grid-cols-12 min-h-screen">
-        <aside className="md:col-span-2 hidden md:flex flex-col justify-between items-center py-10 h-full text-white">
+        <aside className="md:col-span-2 hidden md:flex flex-col justify-between items-stretch px-2 lg:px-4 xl:px-6 py-10 h-full text-white">
           <Logo />
 
           <List />
 
           {/* Icons */}
-          <div>
+          <div className="self-center">
             <div className="grid grid-cols-3 justify-center gap-4 text-white">
               <a href={media.linkedin} target="_blank">
                 <AiFillLinkedin className="text-2xl hover:text-primary hover:scale-110 transition-all duration-300" />
