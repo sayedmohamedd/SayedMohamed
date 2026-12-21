@@ -36,9 +36,10 @@ const TypeWriterComponent = () => {
       <span className="text-primary">
         <Typewriter
           words={[
-            "Full Stack MERN Developer",
-            "Next.js Developer",
-            "Shopify Developer",
+            "Full Stack Developer",
+            "Node.js & NestJS",
+            "Next.js",
+            "Instructor",
           ]}
           loop
           cursor

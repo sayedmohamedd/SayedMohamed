@@ -14,7 +14,7 @@ const poppins = Poppins({
 export const metadata = {
   title: "Sayed Mohamed | Full Stack Developer",
   description:
-    "Front-End Developer | Full Stack Developer | Shopify Developer | Backend Developer | MERN STACK Developer | Javascript Developer | Next.JS Developer | Node.JS Developer",
+    "Sayed Mohamed, Full Stack Developer. Building scalable web applications with Next.js, Node.js, NestJS, PostgreSQL and Prisma.",
 };
 
 export default function RootLayout({ children }) {

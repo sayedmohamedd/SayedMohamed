@@ -68,10 +68,10 @@ const Nav = () => {
           <div>
             <h1 className="text-center text-xl font-semibold">
               <a href="#home">
-                Sayed<span className="ml-1.5 text-primary">Mo</span>
+                Sayed<span className="text-primary"> Mohamed</span>
               </a>
             </h1>
-            <p className="text-lg">web developer</p>
+            <p className="text-lg">Full Stack Developer</p>
           </div>
 
           <button
@@ -110,9 +110,9 @@ const Nav = () => {
         <div className="flex items-center justify-between border-b border-white/10 px-6 py-5">
           <div>
             <p className="text-xl font-semibold">
-              Sayed<span className="ml-1.5 text-primary">Mo</span>
+              Sayed<span className="text-primary"> Mohamed</span>
             </p>
-            <p className="text-sm text-gray-400">web developer</p>
+            <p className="text-sm text-gray-400">Full Stack Developer</p>
           </div>
 
           <button

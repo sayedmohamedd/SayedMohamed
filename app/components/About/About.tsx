@@ -12,10 +12,10 @@ const About = () => {
           </h2>
           <p className="text-2xl mb-5">
             I am a{" "}
-            <span className="text-primary">Full Stack MERN Developer</span>
+            <span className="text-primary">Full Stack Developer</span>
           </p>
           <p className="leading-8 text-gray-300">
-            Full Stack MERN Developer with experience building scalable web
+            Full Stack Developer with experience building scalable web
             applications using React, Next.js, Node.js, Express, and MongoDB. I
             enjoy transforming ideas into high-performance products with clean
             architecture, modern UI, and great user experience.
@@ -61,13 +61,11 @@ const About = () => {
               <p className="text-gray-300">+20 110 212 8186</p>
             </div>
 
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-primary transition-all duration-300 flex flex-col items-center gap-3">
+            <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-primary transition-all duration-300 flex flex-col items-center gap-3 md:col-span-2 xl:col-span-1">
               <BiLogoGmail className="text-2xl text-primary" />
               <h3 className="font-medium">Email</h3>
-              <p className="text-gray-300 text-[13px] tracking-tighter text-center">
-                sayedmohamedsayed026
-                <wbr />
-                @gmail.com
+              <p className="whitespace-nowrap text-[12px] tracking-tighter text-gray-300">
+                sayedmohamedsayed026@gmail.com
               </p>
             </div>
           </div>

@@ -55,7 +55,7 @@ const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
       <nav className="sticky top-0 z-50 bg-dark/90 backdrop-blur-md border-b border-white/10">
         <div className="container mx-auto px-5 py-4 flex items-center justify-between">
           <Link href="/" className="text-xl font-semibold">
-            Sayed<span className="ml-1.5 text-primary">Mo</span>
+            Sayed<span className="text-primary"> Mohamed</span>
           </Link>
 
           <div className="flex items-center gap-4">

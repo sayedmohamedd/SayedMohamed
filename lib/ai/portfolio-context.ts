@@ -2,7 +2,7 @@ import { media, projects, services, skills } from "@/app/utlis/data";
 
 export const VERIFIED_PROFILE = {
   name: "Sayed Mohamed",
-  title: "Full Stack Developer (MERN Stack, Next.js, NestJS, Shopify)",
+  title: "Full Stack Developer",
   experience: "2+ years building production projects",
   // One line to edit when his situation changes. The assistant is not allowed
   // to add a start date, notice period or availability window on top of it.
@@ -16,7 +16,7 @@ export const VERIFIED_PROFILE = {
     "Faculty of Science, Department of Computer Science and Mathematics, Helwan University, 2019 to 2023.",
   languages: "Arabic (native), English (B2).",
   summary:
-    "Full Stack MERN Developer with experience building scalable web applications using React, Next.js, Node.js, Express, NestJS, PostgreSQL, Prisma, and MongoDB. Focused on performance, clean architecture, modern UI, and great user experience.",
+    "Full Stack Developer with experience building scalable web applications using React, Next.js, Node.js, Express, NestJS, PostgreSQL, Prisma, and MongoDB. Focused on performance, clean architecture, modern UI, and great user experience.",
   contact: {
     email: "sayedmohamedsayed026@gmail.com",
     phone: "+20 110 212 8186",
