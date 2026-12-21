@@ -61,7 +61,7 @@ const Nav = () => {
   return (
     <>
       <nav
-        className={`fixed top-0 z-20 -translate-y-full w-full duration-150 ease-in opacity-90 bg-dark`}
+        className={`fixed top-0 z-20 -translate-y-full w-full duration-150 ease-in opacity-90 bg-dark md:hidden`}
         ref={navBar}
       >
         <div className="container relative mx-auto flex justify-between items-center px-5 py-1 h-full text-white">
