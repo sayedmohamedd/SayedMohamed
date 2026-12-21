@@ -22,7 +22,7 @@ const About = () => {
           </p>
 
           {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4 gap-4 my-8">
             <div className="bg-white/5 border border-white/10 rounded-xl p-4 text-center">
               <h3 className="text-primary text-2xl font-bold">10+</h3>
               <p className="text-sm text-gray-300">Projects</p>
@@ -30,17 +30,17 @@ const About = () => {
 
             <div className="bg-white/5 border border-white/10 rounded-xl p-4 text-center">
               <h3 className="text-primary text-2xl font-bold">2+</h3>
-              <p className="text-sm text-gray-300">Years Learning</p>
+              <p className="text-sm text-gray-300">Years</p>
             </div>
 
-            <div className="bg-white/5 border border-white/10 rounded-xl p-4 text-center">
-              <h3 className="text-primary text-lg font-bold">MERN</h3>
-              <p className="text-sm text-gray-300">Stack</p>
+            <div className="bg-white/5 border border-white/10 rounded-xl p-4 text-center flex items-center justify-center">
+              <h3 className="text-primary text-sm font-bold leading-tight">
+                <span className="whitespace-nowrap">TypeScript /</span> NestJS
+              </h3>
             </div>
 
-            <div className="bg-white/5 border border-white/10 rounded-xl p-4 text-center">
-              <h3 className="text-primary text-lg font-bold">Shopify</h3>
-              <p className="text-sm text-gray-300">Developer</p>
+            <div className="bg-white/5 border border-white/10 rounded-xl p-4 text-center flex items-center justify-center">
+              <h3 className="text-primary text-sm font-bold leading-tight">PostgreSQL</h3>
             </div>
           </div>
 
