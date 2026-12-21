@@ -64,7 +64,7 @@ const About = () => {
             <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-primary transition-all duration-300 flex flex-col items-center gap-3">
               <BiLogoGmail className="text-2xl text-primary" />
               <h3 className="font-medium">Email</h3>
-              <p className="text-gray-300 text-sm sm:text-[15px] tracking-tight text-center">
+              <p className="text-gray-300 text-[13px] tracking-tighter text-center">
                 sayedmohamedsayed026
                 <wbr />
                 @gmail.com
