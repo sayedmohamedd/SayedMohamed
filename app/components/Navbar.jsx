@@ -61,7 +61,7 @@ const Nav = () => {
   return (
     <>
       <nav
-        className={`fixed top-0 z-20 -translate-y-full w-full duration-150 ease-in opacity-90 bg-dark md:hidden`}
+        className={`fixed top-0 z-20 -translate-y-full w-full duration-150 ease-in opacity-90 bg-dark`}
         ref={navBar}
       >
         <div className="container relative mx-auto flex justify-between items-center px-5 py-1 h-full text-white">
@@ -74,13 +74,33 @@ const Nav = () => {
             <p className="text-lg">Full Stack Developer</p>
           </div>
 
+          <nav
+            aria-label="Primary navigation"
+            className="hidden shrink-0 items-center gap-3 md:flex lg:gap-4"
+          >
+            {["#about", "#services", "#skills", "#projects", "#contact"].map((href) => {
+              const section = navbar_sections.find((el) => el.id === href);
+              if (!section) return null;
+
+              return (
+                <a
+                  key={href}
+                  href={href}
+                  className="whitespace-nowrap text-xs font-medium text-gray-200 transition-colors hover:text-primary lg:text-sm"
+                >
+                  {href === "#contact" ? "Contact" : section.name}
+                </a>
+              );
+            })}
+          </nav>
+
           <button
             type="button"
             aria-label="Open navigation menu"
             aria-expanded={openDrawer}
             aria-controls="side-drawer"
             onClick={() => setOpenDrawer(true)}
-            className="flex items-center gap-2 rounded-xl border border-white/15 px-3 py-2 text-white transition-all duration-300 hover:border-primary hover:text-primary"
+            className="flex items-center gap-2 rounded-xl border border-white/15 px-3 py-2 text-white transition-all duration-300 hover:border-primary hover:text-primary md:hidden"
           >
             <AiOutlineUnorderedList className="text-2xl" />
             <span className="hidden sm:inline text-sm font-medium">Menu</span>
