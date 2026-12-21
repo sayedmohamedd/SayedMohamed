@@ -1,6 +1,17 @@
 import { MdOutlineWebAsset } from "react-icons/md";
+import { TbApi, TbLayoutDashboard, TbSchool, TbStack2 } from "react-icons/tb";
+
+// one icon per service, keyed from the data so no two cards look the same
+const serviceIcons = {
+  stack: TbStack2,
+  api: TbApi,
+  dashboard: TbLayoutDashboard,
+  teaching: TbSchool,
+};
 
 const Service = ({ service }) => {
+  const Icon = serviceIcons[service.icon] || MdOutlineWebAsset;
+
   return (
     <div
       className="
@@ -38,7 +49,7 @@ const Service = ({ service }) => {
         duration-300
       "
       >
-        <MdOutlineWebAsset className="text-2xl" />
+        <Icon className="text-2xl" />
       </div>
 
       {/* Title */}

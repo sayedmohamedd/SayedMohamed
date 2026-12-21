@@ -3,21 +3,25 @@
 export const services = [
   {
     title: "Full-Stack Product Builds",
+    icon: "stack",
     description:
       "Complete products from the database to the interface: Next.js and React on the front, NestJS and PostgreSQL behind it, TypeScript and Prisma in between.",
   },
   {
     title: "APIs & Data",
+    icon: "api",
     description:
       "REST APIs with NestJS and Express, PostgreSQL schemas through Prisma, and authentication with JWT and role-based access.",
   },
   {
     title: "Interfaces & Dashboards",
+    icon: "dashboard",
     description:
       "Student, teacher, and admin dashboards, course builders, and storefronts in React and Next.js with TypeScript and Tailwind CSS.",
   },
   {
     title: "Teaching Full-Stack JavaScript",
+    icon: "teaching",
     description:
       "Teaching the JavaScript full stack: the language, the backend, and how the pieces connect into one working application.",
   },
@@ -28,185 +32,45 @@ export const services = [
 // section shows the first block and hides the rest behind "Show more".
 export const skills = [
   // current core
-  {
-    name: "TypeScript",
-    icon: "🔷",
-    category: "Language",
-  },
-  {
-    name: "Next.js",
-    icon: "▲",
-    category: "Framework",
-  },
-  {
-    name: "React.js",
-    icon: "⚛",
-    category: "Frontend",
-  },
-  {
-    name: "Node.js",
-    icon: "🟢",
-    category: "Backend",
-  },
-  {
-    name: "NestJS",
-    icon: "🐱",
-    category: "Backend",
-  },
-  {
-    name: "PostgreSQL",
-    icon: "🐘",
-    category: "Database",
-  },
-  {
-    name: "Prisma",
-    icon: "◼",
-    category: "ORM",
-  },
-  {
-    name: "Supabase",
-    icon: "🟩",
-    category: "Backend as a Service",
-  },
-  {
-    name: "REST API",
-    icon: "🔌",
-    category: "Backend",
-  },
-  {
-    name: "LLM APIs",
-    icon: "🤖",
-    category: "AI",
-  },
-  {
-    name: "RAG",
-    icon: "🧠",
-    category: "AI",
-  },
-  {
-    name: "Tailwind CSS",
-    icon: "💨",
-    category: "Styling",
-  },
+  { name: "TypeScript", icon: "typescript", category: "Language" },
+  { name: "Next.js", icon: "nextjs", category: "Framework" },
+  { name: "React.js", icon: "react", category: "Frontend" },
+  { name: "Node.js", icon: "node", category: "Backend" },
+  { name: "NestJS", icon: "nestjs", category: "Backend" },
+  { name: "PostgreSQL", icon: "postgresql", category: "Database" },
+  { name: "Prisma", icon: "prisma", category: "ORM" },
+  { name: "Supabase", icon: "supabase", category: "Backend as a Service" },
+  { name: "REST API", icon: "rest", category: "Backend" },
+  { name: "LLM APIs", icon: "llm", category: "AI" },
+  { name: "RAG", icon: "rag", category: "AI" },
+  { name: "Tailwind CSS", icon: "tailwind", category: "Styling" },
 
   // also used on shipped projects
-  {
-    name: "MongoDB",
-    icon: "🍃",
-    category: "Database",
-  },
-  {
-    name: "JavaScript",
-    icon: "⚡",
-    category: "Language",
-  },
-  {
-    name: "Express.js",
-    icon: "🚀",
-    category: "Backend",
-  },
-  {
-    name: "Jest",
-    icon: "🧪",
-    category: "Testing",
-  },
-  {
-    name: "Socket.io",
-    icon: "🔄",
-    category: "Backend",
-  },
-  {
-    name: "Redux Toolkit",
-    icon: "🛠",
-    category: "State Management",
-  },
-  {
-    name: "Zustand",
-    icon: "🐻",
-    category: "State Management",
-  },
-  {
-    name: "JWT",
-    icon: "🔐",
-    category: "Authentication",
-  },
-  {
-    name: "OAuth",
-    icon: "🔑",
-    category: "Authentication",
-  },
-  {
-    name: "MySQL",
-    icon: "🗄",
-    category: "Database",
-  },
-  {
-    name: "TypeORM",
-    icon: "🧱",
-    category: "ORM",
-  },
-  {
-    name: "Zod",
-    icon: "✅",
-    category: "Validation",
-  },
+  { name: "MongoDB", icon: "mongodb", category: "Database" },
+  { name: "JavaScript", icon: "javascript", category: "Language" },
+  { name: "Express.js", icon: "express", category: "Backend" },
+  { name: "Jest", icon: "jest", category: "Testing" },
+  { name: "Socket.io", icon: "socketio", category: "Backend" },
+  { name: "Redux Toolkit", icon: "redux", category: "State Management" },
+  { name: "Zustand", icon: "zustand", category: "State Management" },
+  { name: "JWT", icon: "jwt", category: "Authentication" },
+  { name: "OAuth", icon: "oauth", category: "Authentication" },
+  { name: "MySQL", icon: "mysql", category: "Database" },
+  { name: "TypeORM", icon: "typeorm", category: "ORM" },
+  { name: "Zod", icon: "zod", category: "Validation" },
 
   // tools
-  {
-    name: "Cloudinary",
-    icon: "☁️",
-    category: "Tools",
-  },
-  {
-    name: "Git",
-    icon: "📦",
-    category: "Tools",
-  },
-  {
-    name: "GitHub",
-    icon: "🐙",
-    category: "Tools",
-  },
-  {
-    name: "Vercel",
-    icon: "▲",
-    category: "Tools",
-  },
-  {
-    name: "Framer Motion",
-    icon: "🎬",
-    category: "Animation",
-  },
-  {
-    name: "React Query",
-    icon: "🔄",
-    category: "Tools",
-  },
-  {
-    name: "Axios",
-    icon: "📡",
-    category: "Tools",
-  },
-  {
-    name: "HTML5",
-    icon: "🌐",
-    category: "Frontend",
-  },
-  {
-    name: "CSS3",
-    icon: "🎨",
-    category: "Frontend",
-  },
-  {
-    name: "Python",
-    icon: "🐍",
-    category: "Tools",
-  },
-  {
-    name: "Figma",
-    icon: "🎯",
-    category: "Design",
-  },
+  { name: "Cloudinary", icon: "cloudinary", category: "Tools" },
+  { name: "Git", icon: "git", category: "Tools" },
+  { name: "GitHub", icon: "github", category: "Tools" },
+  { name: "Vercel", icon: "vercel", category: "Tools" },
+  { name: "Framer Motion", icon: "framer", category: "Animation" },
+  { name: "React Query", icon: "reactquery", category: "Tools" },
+  { name: "Axios", icon: "axios", category: "Tools" },
+  { name: "HTML5", icon: "html5", category: "Frontend" },
+  { name: "CSS3", icon: "css3", category: "Frontend" },
+  { name: "Python", icon: "python", category: "Tools" },
+  { name: "Figma", icon: "figma", category: "Design" },
 ];
 
 export type Project = {
