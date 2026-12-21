@@ -79,14 +79,16 @@ const Project = ({ project, featured = false }) => {
 
         {/* Buttons */}
         <div className="mt-4 flex gap-3 transition-opacity duration-300 md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100">
-          <a
-            href={project?.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-lg bg-primary px-4 py-2 font-medium text-white transition hover:scale-105"
-          >
-            Visit Live
-          </a>
+          {project?.live && (
+            <a
+              href={project?.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-lg bg-primary px-4 py-2 font-medium text-white transition hover:scale-105"
+            >
+              Visit Live
+            </a>
+          )}
           <Link
             href={`/projects/${project?.slug}`}
             className="rounded-lg border border-white/20 bg-white/10 px-4 py-2 transition hover:bg-white/20"

@@ -134,7 +134,7 @@ const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
 
             {/* Buttons */}
             <div className="flex flex-wrap gap-3 mt-8">
-              {project?.link && (
+              {project?.live && (
                 <a
                   href={project?.link}
                   target="_blank"
@@ -232,7 +232,7 @@ const ProjectDetails = async ({ params }: { params: { slug: string } }) => {
                   </div>
                 )}
 
-                {project?.link && (
+                {project?.live && (
                   <div>
                     <p className="text-sm text-gray-500 mb-1">Live</p>
                     <a
