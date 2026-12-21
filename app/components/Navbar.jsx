@@ -41,11 +41,17 @@ const Nav = () => {
     };
 
     const previousOverflow = document.body.style.overflow;
+    const previousPadding = document.body.style.paddingRight;
+    // lock the page without letting the scrollbar disappear, otherwise the
+    // whole layout shifts sideways the moment the drawer opens
+    const scrollbar = window.innerWidth - document.documentElement.clientWidth;
     document.body.style.overflow = "hidden";
+    if (scrollbar > 0) document.body.style.paddingRight = `${scrollbar}px`;
     window.addEventListener("keydown", handleKey);
 
     return () => {
       document.body.style.overflow = previousOverflow;
+      document.body.style.paddingRight = previousPadding;
       window.removeEventListener("keydown", handleKey);
     };
   }, [openDrawer]);
