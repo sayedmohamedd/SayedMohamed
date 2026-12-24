@@ -106,7 +106,7 @@ const Header = () => {
               </a>
               <a
                 onClick={() => track("Resume Download")}
-                href="./Sayed Mohamed Sayed - Full Stack Developer.pdf"
+                href="./Sayed Mohamed Sayed - Full-Stack Developer.pdf"
                 download
                 className="px-6 py-3 rounded-xl border border-white/20 hover:border-primary hover:text-primary transition-all"
               >

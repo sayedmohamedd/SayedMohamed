@@ -26,7 +26,7 @@ export const VERIFIED_PROFILE = {
     hackerrank: media.hackerrank,
     facebook: media.facebook,
     instagram: media.instagram,
-    resumePath: "/Sayed Mohamed Sayed - Full Stack Developer.pdf",
+    resumePath: "/Sayed Mohamed Sayed - Full-Stack Developer.pdf",
   },
 } as const;
 

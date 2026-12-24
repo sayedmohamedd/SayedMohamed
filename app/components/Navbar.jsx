@@ -8,7 +8,7 @@ import { track } from "@vercel/analytics";
 import { AiOutlineUnorderedList, AiOutlineClose } from "react-icons/ai";
 import { navbar_sections } from "../utlis/data";
 
-const CV_PATH = "/Sayed Mohamed Sayed - Full Stack Developer.pdf";
+const CV_PATH = "/Sayed Mohamed Sayed - Full-Stack Developer.pdf";
 
 const Nav = () => {
   const [openDrawer, setOpenDrawer] = useState(false);

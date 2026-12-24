@@ -46,7 +46,7 @@ const About = () => {
 
           {/* CV Button */}
           <a
-            href="./Sayed Mohamed Sayed - Full Stack Developer.pdf"
+            href="./Sayed Mohamed Sayed - Full-Stack Developer.pdf"
             download
             className="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-primary text-white font-medium hover:scale-105 transition-all duration-300 mb-8"
           >

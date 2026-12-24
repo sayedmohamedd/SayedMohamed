@@ -69,7 +69,7 @@ const List = () => {
       <li>
         <a
           onClick={() => track("Resume Download")}
-          href="./Sayed Mohamed Sayed - Full Stack Developer.pdf"
+          href="./Sayed Mohamed Sayed - Full-Stack Developer.pdf"
           download
           className="btn font-medium px-2 py-1 rounded-lg bg-primary"
         >
