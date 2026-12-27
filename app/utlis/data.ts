@@ -96,6 +96,71 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: "PARANOVA",
+    slug: "paranova",
+    description:
+      "A bilingual Arabic and English showcase for a Media Academy student team's documentaries, podcasts and sketches, with a dashboard that lets one admin publish everything without a developer. Next.js on Supabase, with Cloudinary and Mux for the media.",
+    tagline:
+      "A bilingual media showcase with its own publishing dashboard.",
+    overview:
+      "PARANOVA is a team graduation project: a public site where visitors watch and listen to the team's work with no account, and a private dashboard where a single admin runs the catalog. The interface exists in Arabic and English, so the same content reads right-to-left or left-to-right, and every item keeps the language it was made in.",
+    role: "Full Stack Developer · Team Project",
+    type: "Bilingual Media Platform",
+    year: "2026",
+    link: "https://paranova-beta.vercel.app",
+    github: "https://github.com/KerolosNessim/paranova",
+    image: "/projects/paranova.png",
+    cardImage: "/projects/cards/paranova.png",
+    cardImageWide: "/projects/cards/paranova-wide.png",
+    live: true,
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Cloudinary",
+      "Mux",
+      "Tailwind CSS",
+    ],
+    highlights: [
+      "A bilingual Next.js app: /ar and /en as real URLs, full RTL mirroring, and every interface string in two message files.",
+      "The public site: a hero carousel with the team promo first, rails for the latest releases, documentaries, podcasts and sketches, and a player page for each item.",
+      "An admin dashboard behind Supabase auth: a form per content type with credits and timestamped topics, publishing and featuring, plus shows, team members and site texts.",
+      "A media pipeline that keeps files off the app server: signed Cloudinary uploads, and Mux direct upload in resumable parts.",
+    ],
+    sections: [
+      {
+        title: "Two languages, one catalog",
+        body: "Arabic is the default at /ar and English lives at /en, with the whole layout mirrored for right-to-left. Interface text comes from two message files, while each item keeps the language it was made in and renders with dir auto, so an English documentary sits inside an Arabic page without breaking the line.",
+      },
+      {
+        title: "Publishing without a developer",
+        body: "The admin signs in with email and password, and every write goes through a Server Action that checks the role, validates with Zod and revalidates the pages it touched. Postgres Row Level Security enforces the same rule underneath: anyone may read published items, only the admin may write. The session ends after 60 idle minutes.",
+      },
+      {
+        title: "Media that never touches the server",
+        body: "The browser asks for a one-time Cloudinary signature and uploads straight there, or sends a Mux upload in 8 MB resumable parts and waits for the asset to be ready. Playback is Mux Player or a native video and audio element, and both share the same currentTime API, which is what lets a timestamped topic seek the player.",
+      },
+    ],
+    features: [
+      "Arabic RTL and English LTR interfaces on separate URLs",
+      "Home hero carousel: the team promo, then featured items",
+      "Rails for latest releases, documentaries, podcasts and sketches",
+      "Documentaries grid with a production-year filter",
+      "Podcast episodes grouped by show and season",
+      "Timestamped topics that seek the player",
+      "Sketches in 16:9 or 9:16 by orientation",
+      "Search across titles, descriptions and crew names, with Arabic letter normalization",
+      "Admin dashboard with content list, filters and view counts",
+      "Content form with per-type fields, credits and topics",
+      "Cloudinary or Mux upload chosen per item",
+      "Site texts, social links, promo and team editable in both languages",
+      "Row Level Security: public reads published items only, admin writes",
+      "Anonymous view counter, one per session per item",
+      "Dark and light themes, both remembered on the device",
+    ],
+  },
+  {
     name: "EduCore",
     slug: "educore",
     description:
