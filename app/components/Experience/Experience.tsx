@@ -17,6 +17,7 @@ const Experience = () => {
                 border
                 border-white/10
                 bg-white/5
+                backdrop-blur-md
                 p-6
                 transition-all
                 duration-300
@@ -30,12 +31,12 @@ const Experience = () => {
                     <span className="text-primary"> · {job.company}</span>
                   )}
                 </h3>
-                <p className="whitespace-nowrap text-sm font-medium text-gray-400">
+                <p className="whitespace-nowrap text-sm font-medium text-gray-300">
                   {job.period}
                 </p>
               </div>
 
-              <p className="mt-3 text-sm leading-relaxed text-gray-400">
+              <p className="mt-3 text-sm leading-relaxed text-gray-300">
                 {job.summary}
               </p>
             </div>
