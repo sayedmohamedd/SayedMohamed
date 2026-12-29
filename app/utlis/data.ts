@@ -282,7 +282,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: "Abdeltawab Ahmed",
+    name: "Abdeltawab Portfolio",
     slug: "abdeltawab",
     description:
       "A personal site for an AI and automation engineer, built around the work itself: a terminal-style profile block with the engineer's stack and focus, skills grouped by discipline, and a numbered index of projects where each one gets its own block with the problem it solves and the exact stack behind it.",
@@ -290,7 +290,7 @@ export const projects: Project[] = [
       "A terminal-style portfolio built around the engineer's work.",
     overview:
       "The page is written for the audience that will read it, recruiters and other engineers: the profile is presented as a code block, the sections read like files, and the projects take most of the space. Content runs from multi-agent systems and RAG pipelines to an AI storytelling product.",
-    role: "Developer",
+    role: "Developer · Client Project",
     type: "Personal Portfolio",
     year: "2026",
     link: "https://abdeltawwab.vercel.app",
@@ -607,11 +607,36 @@ export const media = {
   instagram: "https://www.instagram.com/_sayedmuhammed",
 };
 
+// Work history, stated the way the CV states it: current roles, newest first.
+export type Experience = {
+  role: string;
+  company?: string;
+  period: string;
+  summary: string;
+};
+
+export const experience: Experience[] = [
+  {
+    role: "Full Stack JavaScript Instructor",
+    company: "AMIT",
+    period: "October 2026 – Present",
+    summary:
+      "Deliver structured Full-Stack JavaScript training across frontend and backend technologies, and review technical scripts, learning materials and recorded lessons for clarity and technical accuracy.",
+  },
+  {
+    role: "Freelance Full Stack Developer",
+    period: "2023 – Present",
+    summary:
+      "Delivered 3 paid client projects end to end, from requirements gathering and system design through implementation and deployment to Vercel.",
+  },
+];
+
 export const navbar_sections = [
-  { id: "#about", name: "About" },
-  { id: "#services", name: "Services" },
   { id: "#projects", name: "Projects" },
+  { id: "#about", name: "About" },
+  { id: "#experience", name: "Experience" },
   { id: "#skills", name: "Skills" },
+  { id: "#services", name: "Services" },
   { id: "#contact", name: "Contact Us" },
 ];
 

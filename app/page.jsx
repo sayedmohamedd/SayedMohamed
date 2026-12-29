@@ -1,5 +1,6 @@
 // components
 import About from "./components/About/About";
+import Experience from "./components/Experience/Experience";
 import Services from "./components/Services/Services";
 import Skills from "./components/Skills/Skills";
 import Projects from "./components/Projects/Projects";
@@ -12,10 +13,11 @@ export default function Home() {
     <>
       <Navbar />
       <Header />
-      <About />
-      <Services />
-      <Skills />
       <Projects />
+      <About />
+      <Experience />
+      <Skills />
+      <Services />
       <Contact />
     </>
   );
