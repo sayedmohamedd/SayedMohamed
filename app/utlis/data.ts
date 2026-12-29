@@ -629,6 +629,20 @@ export const experience: Experience[] = [
     summary:
       "Delivered 3 paid client projects end to end, from requirements gathering and system design through implementation and deployment to Vercel.",
   },
+  {
+    role: "React Developer",
+    company: "INT",
+    period: "July 2022 – September 2022",
+    summary:
+      "Built responsive React.js and Next.js interfaces with reusable components, Tailwind CSS and Framer Motion, and handled API data fetching and caching with TanStack React Query.",
+  },
+  {
+    role: "Frontend Intern",
+    company: "ITI (Information Technology Institute)",
+    period: "2023",
+    summary:
+      "Worked with HTML, CSS, JavaScript, React, Bootstrap and Tailwind CSS.",
+  },
 ];
 
 export const navbar_sections = [
