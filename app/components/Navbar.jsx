@@ -78,7 +78,7 @@ const Nav = () => {
             aria-label="Primary navigation"
             className="hidden shrink-0 items-center gap-3 md:flex lg:gap-4"
           >
-            {["#about", "#services", "#skills", "#projects", "#contact"].map((href) => {
+            {["#projects", "#about", "#experience", "#skills", "#services", "#contact"].map((href) => {
               const section = navbar_sections.find((el) => el.id === href);
               if (!section) return null;
 

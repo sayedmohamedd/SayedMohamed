@@ -12,10 +12,10 @@ const List = () => {
         className="flex justify-center items-center font-extrabold"
       >
         <a
-          href="#about"
+          href="#projects"
           className="font-medium  duration-75 ease-in hover:text-primary"
         >
-          About
+          Projects
         </a>
       </motion.li>
       <motion.li
@@ -24,16 +24,28 @@ const List = () => {
         transition={{ delay: 0.1 }}
       >
         <a
-          href="#services"
+          href="#about"
           className="font-medium duration-75 ease-in hover:text-primary"
         >
-          Services
+          About
         </a>
       </motion.li>
       <motion.li
         initial={{ opacity: 0, x: -20 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ delay: 0.2 }}
+      >
+        <a
+          href="#experience"
+          className="font-medium duration-75 ease-in hover:text-primary"
+        >
+          Experience
+        </a>
+      </motion.li>
+      <motion.li
+        initial={{ opacity: 0, x: -20 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ delay: 0.3 }}
       >
         <a
           href="#skills"
@@ -45,19 +57,19 @@ const List = () => {
       <motion.li
         initial={{ opacity: 0, x: -20 }}
         animate={{ opacity: 1, x: 0 }}
-        transition={{ delay: 0.3 }}
+        transition={{ delay: 0.4 }}
       >
         <a
-          href="#projects"
+          href="#services"
           className="font-medium duration-75 ease-in hover:text-primary"
         >
-          Projects
+          Services
         </a>
       </motion.li>
       <motion.li
         initial={{ opacity: 0, x: -20 }}
         animate={{ opacity: 1, x: 0 }}
-        transition={{ delay: 0.4 }}
+        transition={{ delay: 0.5 }}
       >
         <a
           href="#contact"
